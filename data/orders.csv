@@ -1,0 +1,1465 @@
+order_id,order_date,region,category,product,quantity,unit_price,revenue
+ORD-00001,2026-11-09,North,Groceries,Dark Chocolate,5,3.93,19.65
+ORD-00002,2026-11-09,North,Home & Garden,Plant Pot Set,2,34.53,69.06
+ORD-00003,2026-11-09,West,Clothing,Winter Jacket,3,141.52,424.56
+ORD-00004,2026-11-09,North,Clothing,Sneakers,1,91.42,91.42
+ORD-00005,2026-11-09,North,Electronics,Bluetooth Speaker,2,61.38,122.76
+ORD-00006,2026-11-09,West,Home & Garden,Table Lamp,1,41.97,41.97
+ORD-00007,2026-11-09,East,Home & Garden,Table Lamp,3,46.66,139.98
+ORD-00008,2026-11-09,North,Clothing,T-Shirt,1,21.11,21.11
+ORD-00009,2026-11-09,West,Groceries,Pasta Pack,2,2.36,4.72
+ORD-00010,2026-11-09,South,Sports,Dumbbell Set,1,75.29,75.29
+ORD-00011,2026-11-09,North,Clothing,Sneakers,1,96.08,96.08
+ORD-00012,2026-11-09,North,Groceries,Dark Chocolate,1,3.58,3.58
+ORD-00013,2026-11-09,East,Home & Garden,Cordless Drill,1,121.29,121.29
+ORD-00014,2026-11-09,North,Home & Garden,Plant Pot Set,3,37.20,111.60
+ORD-00015,2026-11-09,North,Sports,Running Shoes,1,115.91,115.91
+ORD-00016,2026-11-09,North,Electronics,Wireless Headphones,4,140.71,562.84
+ORD-00017,2026-11-09,East,Home & Garden,Table Lamp,1,45.07,45.07
+ORD-00018,2026-11-09,South,Groceries,Olive Oil,3,9.21,27.63
+ORD-00019,2026-11-09,North,Sports,Yoga Mat,2,25.49,50.98
+ORD-00020,2026-11-09,South,Clothing,Winter Jacket,1,122.28,122.28
+ORD-00021,2026-11-09,South,Electronics,Laptop,5,955.82,4779.10
+ORD-00022,2026-11-09,South,Electronics,Laptop,1,979.34,979.34
+ORD-00023,2026-11-09,East,Home & Garden,Table Lamp,3,48.86,146.58
+ORD-00024,2026-11-09,South,Sports,Football,2,24.18,48.36
+ORD-00025,2026-11-09,North,Home & Garden,Garden Hose,1,27.54,27.54
+ORD-00026,2026-11-09,North,Home & Garden,Table Lamp,2,40.56,81.12
+ORD-00027,2026-11-09,North,Electronics,Wireless Headphones,1,138.28,138.28
+ORD-00028,2026-11-09,West,Sports,Dumbbell Set,2,79.62,159.24
+ORD-00029,2026-11-09,North,Home & Garden,Table Lamp,3,47.56,142.68
+ORD-00030,2026-11-09,West,Electronics,Laptop,1,872.80,872.80
+ORD-00031,2026-11-09,West,Electronics,Wireless Headphones,2,117.66,235.32
+ORD-00032,2026-11-09,South,Electronics,Smartphone,1,749.50,749.50
+ORD-00033,2026-11-09,West,Clothing,Jeans,1,63.42,63.42
+ORD-00034,2026-11-09,West,Groceries,Organic Coffee,5,11.38,56.90
+ORD-00035,2026-11-09,North,Groceries,Olive Oil,2,9.24,18.48
+ORD-00036,2026-11-09,South,Clothing,T-Shirt,1,18.57,18.57
+ORD-00037,2026-11-09,East,Groceries,Dark Chocolate,2,3.73,7.46
+ORD-00038,2026-11-09,West,Groceries,Dark Chocolate,1,3.63,3.63
+ORD-00039,2026-11-09,East,Home & Garden,Garden Hose,1,30.44,30.44
+ORD-00040,2026-11-09,West,Home & Garden,Table Lamp,2,41.01,82.02
+ORD-00041,2026-11-09,North,Electronics,Wireless Headphones,1,133.52,133.52
+ORD-00042,2026-11-09,North,Groceries,Olive Oil,1,10.06,10.06
+ORD-00043,2026-11-09,East,Sports,Running Shoes,1,119.56,119.56
+ORD-00044,2026-11-10,South,Clothing,Sneakers,2,82.43,164.86
+ORD-00045,2026-11-10,South,Groceries,Organic Coffee,2,11.27,22.54
+ORD-00046,2026-11-10,North,Electronics,Smartphone,1,799.94,799.94
+ORD-00047,2026-11-10,West,Electronics,Smartphone,1,778.15,778.15
+ORD-00048,2026-11-10,West,Sports,Yoga Mat,2,25.84,51.68
+ORD-00049,2026-11-10,East,Electronics,Smartphone,4,761.36,3045.44
+ORD-00050,2026-11-10,North,Electronics,Bluetooth Speaker,2,60.24,120.48
+ORD-00051,2026-11-10,West,Home & Garden,Plant Pot Set,1,34.04,34.04
+ORD-00052,2026-11-10,North,Electronics,Laptop,1,958.22,958.22
+ORD-00053,2026-11-10,East,Electronics,Bluetooth Speaker,1,55.01,55.01
+ORD-00054,2026-11-10,West,Home & Garden,Garden Hose,4,26.54,106.16
+ORD-00055,2026-11-10,North,Home & Garden,Plant Pot Set,1,34.56,34.56
+ORD-00056,2026-11-10,North,Clothing,T-Shirt,1,21.49,21.49
+ORD-00057,2026-11-10,West,Electronics,Laptop,3,984.20,2952.60
+ORD-00058,2026-11-10,West,Clothing,Jeans,3,64.62,193.86
+ORD-00059,2026-11-10,East,Electronics,Bluetooth Speaker,1,62.33,62.33
+ORD-00060,2026-11-10,North,Sports,Dumbbell Set,3,75.32,225.96
+ORD-00061,2026-11-10,South,Groceries,Dark Chocolate,3,3.68,11.04
+ORD-00062,2026-11-10,South,Clothing,Jeans,2,55.73,111.46
+ORD-00063,2026-11-10,East,Clothing,T-Shirt,1,21.76,21.76
+ORD-00064,2026-11-10,West,Clothing,Winter Jacket,1,140.33,140.33
+ORD-00065,2026-11-10,North,Electronics,Bluetooth Speaker,2,53.55,107.10
+ORD-00066,2026-11-10,South,Groceries,Dark Chocolate,2,3.98,7.96
+ORD-00067,2026-11-10,South,Home & Garden,Plant Pot Set,1,30.90,30.90
+ORD-00068,2026-11-10,East,Groceries,Olive Oil,1,9.63,9.63
+ORD-00069,2026-11-10,West,Clothing,Winter Jacket,1,133.22,133.22
+ORD-00070,2026-11-10,South,Home & Garden,Cordless Drill,2,114.86,229.72
+ORD-00071,2026-11-10,East,Electronics,Laptop,4,930.88,3723.52
+ORD-00072,2026-11-10,East,Clothing,T-Shirt,1,19.12,19.12
+ORD-00073,2026-11-10,North,Home & Garden,Plant Pot Set,1,33.76,33.76
+ORD-00074,2026-11-10,East,Home & Garden,Table Lamp,1,46.43,46.43
+ORD-00075,2026-11-10,East,Home & Garden,Garden Hose,3,30.85,92.55
+ORD-00076,2026-11-10,West,Clothing,Jeans,1,54.84,54.84
+ORD-00077,2026-11-10,South,Home & Garden,Garden Hose,4,28.74,114.96
+ORD-00078,2026-11-10,East,Sports,Football,1,21.98,21.98
+ORD-00079,2026-11-10,West,Electronics,Wireless Headphones,1,136.18,136.18
+ORD-00080,2026-11-11,West,Sports,Football,1,20.02,20.02
+ORD-00081,2026-11-11,East,Clothing,Sneakers,5,91.98,459.90
+ORD-00082,2026-11-11,South,Groceries,Dark Chocolate,2,3.99,7.98
+ORD-00083,2026-11-11,South,Groceries,Dark Chocolate,3,4.21,12.63
+ORD-00084,2026-11-11,East,Clothing,Jeans,1,63.01,63.01
+ORD-00085,2026-11-11,North,Home & Garden,Table Lamp,1,42.97,42.97
+ORD-00086,2026-11-11,North,Clothing,Winter Jacket,1,139.14,139.14
+ORD-00087,2026-11-11,South,Clothing,Jeans,1,61.44,61.44
+ORD-00088,2026-11-11,South,Home & Garden,Cordless Drill,3,108.58,325.74
+ORD-00089,2026-11-11,South,Sports,Yoga Mat,3,26.78,80.34
+ORD-00090,2026-11-11,West,Electronics,Bluetooth Speaker,1,56.62,56.62
+ORD-00091,2026-11-11,South,Groceries,Olive Oil,1,9.88,9.88
+ORD-00092,2026-11-11,West,Clothing,Sneakers,3,92.99,278.97
+ORD-00093,2026-11-11,East,Groceries,Organic Coffee,2,13.52,27.04
+ORD-00094,2026-11-11,North,Electronics,Laptop,2,833.50,1667.00
+ORD-00095,2026-11-11,West,Clothing,Jeans,1,58.47,58.47
+ORD-00096,2026-11-11,North,Clothing,Sneakers,1,84.59,84.59
+ORD-00097,2026-11-11,West,Home & Garden,Plant Pot Set,1,32.12,32.12
+ORD-00098,2026-11-11,North,Electronics,Wireless Headphones,1,140.60,140.60
+ORD-00099,2026-11-11,West,Electronics,Smartphone,1,794.78,794.78
+ORD-00100,2026-11-11,East,Home & Garden,Plant Pot Set,1,35.81,35.81
+ORD-00101,2026-11-11,North,Sports,Yoga Mat,1,26.39,26.39
+ORD-00102,2026-11-11,North,Home & Garden,Plant Pot Set,4,34.52,138.08
+ORD-00103,2026-11-11,East,Groceries,Olive Oil,2,9.06,18.12
+ORD-00104,2026-11-11,North,Electronics,Bluetooth Speaker,2,63.13,126.26
+ORD-00105,2026-11-11,North,Groceries,Organic Coffee,1,12.12,12.12
+ORD-00106,2026-11-11,South,Home & Garden,Plant Pot Set,1,30.69,30.69
+ORD-00107,2026-11-11,East,Clothing,Winter Jacket,3,132.50,397.50
+ORD-00108,2026-11-11,East,Clothing,Winter Jacket,4,131.99,527.96
+ORD-00109,2026-11-11,West,Home & Garden,Plant Pot Set,1,32.79,32.79
+ORD-00110,2026-11-11,East,Clothing,Sneakers,2,84.44,168.88
+ORD-00111,2026-11-11,South,Clothing,T-Shirt,1,19.88,19.88
+ORD-00112,2026-11-11,East,Clothing,Winter Jacket,4,124.88,499.52
+ORD-00113,2026-11-11,North,Clothing,T-Shirt,1,19.97,19.97
+ORD-00114,2026-11-11,South,Clothing,Jeans,2,61.25,122.50
+ORD-00115,2026-11-11,North,Groceries,Organic Coffee,1,11.99,11.99
+ORD-00116,2026-11-11,South,Sports,Running Shoes,2,109.41,218.82
+ORD-00117,2026-11-11,North,Sports,Running Shoes,2,106.74,213.48
+ORD-00118,2026-11-11,West,Clothing,Jeans,3,56.82,170.46
+ORD-00119,2026-11-12,East,Sports,Dumbbell Set,2,74.52,149.04
+ORD-00120,2026-11-12,North,Groceries,Pasta Pack,3,2.74,8.22
+ORD-00121,2026-11-12,North,Clothing,Winter Jacket,2,116.47,232.94
+ORD-00122,2026-11-12,West,Groceries,Pasta Pack,1,2.60,2.60
+ORD-00123,2026-11-12,South,Home & Garden,Garden Hose,2,29.43,58.86
+ORD-00124,2026-11-12,North,Electronics,Wireless Headphones,3,122.61,367.83
+ORD-00125,2026-11-12,North,Electronics,Laptop,2,822.42,1644.84
+ORD-00126,2026-11-12,South,Electronics,Bluetooth Speaker,1,54.11,54.11
+ORD-00127,2026-11-12,West,Clothing,Jeans,1,62.25,62.25
+ORD-00128,2026-11-12,East,Clothing,Sneakers,2,85.54,171.08
+ORD-00129,2026-11-12,North,Sports,Dumbbell Set,1,80.98,80.98
+ORD-00130,2026-11-12,East,Clothing,T-Shirt,1,18.53,18.53
+ORD-00131,2026-11-12,East,Home & Garden,Garden Hose,2,27.44,54.88
+ORD-00132,2026-11-12,East,Clothing,Jeans,3,64.00,192.00
+ORD-00133,2026-11-12,East,Sports,Dumbbell Set,2,77.82,155.64
+ORD-00134,2026-11-12,North,Groceries,Olive Oil,1,9.05,9.05
+ORD-00135,2026-11-12,North,Sports,Running Shoes,2,108.66,217.32
+ORD-00136,2026-11-12,North,Clothing,Winter Jacket,2,129.01,258.02
+ORD-00137,2026-11-12,North,Electronics,Laptop,2,941.17,1882.34
+ORD-00138,2026-11-12,North,Clothing,T-Shirt,2,21.89,43.78
+ORD-00139,2026-11-12,West,Electronics,Smartphone,2,794.29,1588.58
+ORD-00140,2026-11-12,North,Electronics,Laptop,2,923.23,1846.46
+ORD-00141,2026-11-12,North,Clothing,Winter Jacket,1,124.38,124.38
+ORD-00142,2026-11-12,West,Clothing,Sneakers,4,85.23,340.92
+ORD-00143,2026-11-12,North,Home & Garden,Cordless Drill,1,109.20,109.20
+ORD-00144,2026-11-12,South,Sports,Yoga Mat,2,25.79,51.58
+ORD-00145,2026-11-12,South,Electronics,Bluetooth Speaker,2,60.45,120.90
+ORD-00146,2026-11-12,South,Electronics,Bluetooth Speaker,4,59.58,238.32
+ORD-00147,2026-11-12,East,Sports,Yoga Mat,2,22.64,45.28
+ORD-00148,2026-11-12,North,Sports,Running Shoes,2,111.12,222.24
+ORD-00149,2026-11-12,West,Groceries,Organic Coffee,1,12.40,12.40
+ORD-00150,2026-11-12,West,Home & Garden,Plant Pot Set,1,34.06,34.06
+ORD-00151,2026-11-12,North,Groceries,Olive Oil,1,9.81,9.81
+ORD-00152,2026-11-12,East,Home & Garden,Table Lamp,1,48.28,48.28
+ORD-00153,2026-11-12,North,Clothing,Winter Jacket,1,137.27,137.27
+ORD-00154,2026-11-12,South,Home & Garden,Cordless Drill,1,127.69,127.69
+ORD-00155,2026-11-12,North,Clothing,Sneakers,1,88.21,88.21
+ORD-00156,2026-11-12,North,Sports,Football,3,20.83,62.49
+ORD-00157,2026-11-12,West,Sports,Football,2,21.50,43.00
+ORD-00158,2026-11-13,West,Groceries,Dark Chocolate,1,4.26,4.26
+ORD-00159,2026-11-13,South,Clothing,T-Shirt,1,21.39,21.39
+ORD-00160,2026-11-13,North,Clothing,Jeans,2,57.94,115.88
+ORD-00161,2026-11-13,East,Home & Garden,Plant Pot Set,2,32.90,65.80
+ORD-00162,2026-11-13,West,Groceries,Dark Chocolate,2,4.25,8.50
+ORD-00163,2026-11-13,East,Home & Garden,Garden Hose,1,29.68,29.68
+ORD-00164,2026-11-13,North,Clothing,Jeans,1,61.91,61.91
+ORD-00165,2026-11-13,West,Home & Garden,Garden Hose,2,28.67,57.34
+ORD-00166,2026-11-13,North,Electronics,Wireless Headphones,1,123.67,123.67
+ORD-00167,2026-11-13,West,Home & Garden,Table Lamp,1,42.03,42.03
+ORD-00168,2026-11-13,North,Home & Garden,Table Lamp,2,44.98,89.96
+ORD-00169,2026-11-13,West,Home & Garden,Cordless Drill,1,113.18,113.18
+ORD-00170,2026-11-13,West,Groceries,Olive Oil,4,9.06,36.24
+ORD-00171,2026-11-13,North,Clothing,Sneakers,2,92.39,184.78
+ORD-00172,2026-11-13,North,Groceries,Dark Chocolate,1,3.59,3.59
+ORD-00173,2026-11-13,South,Clothing,Winter Jacket,3,116.67,350.01
+ORD-00174,2026-11-13,West,Electronics,Wireless Headphones,3,139.59,418.77
+ORD-00175,2026-11-13,East,Groceries,Olive Oil,1,10.11,10.11
+ORD-00176,2026-11-13,East,Home & Garden,Table Lamp,4,46.15,184.60
+ORD-00177,2026-11-13,North,Clothing,Sneakers,1,80.69,80.69
+ORD-00178,2026-11-13,North,Groceries,Pasta Pack,1,2.62,2.62
+ORD-00179,2026-11-13,West,Home & Garden,Plant Pot Set,4,34.21,136.84
+ORD-00180,2026-11-13,West,Clothing,Sneakers,1,97.32,97.32
+ORD-00181,2026-11-13,West,Groceries,Dark Chocolate,1,4.26,4.26
+ORD-00182,2026-11-13,North,Groceries,Dark Chocolate,3,4.26,12.78
+ORD-00183,2026-11-13,North,Groceries,Organic Coffee,1,11.91,11.91
+ORD-00184,2026-11-13,West,Sports,Running Shoes,3,111.86,335.58
+ORD-00185,2026-11-13,West,Electronics,Smartphone,2,794.44,1588.88
+ORD-00186,2026-11-13,South,Clothing,Jeans,2,60.74,121.48
+ORD-00187,2026-11-13,North,Sports,Football,1,20.31,20.31
+ORD-00188,2026-11-13,North,Groceries,Organic Coffee,4,11.49,45.96
+ORD-00189,2026-11-13,West,Clothing,Sneakers,2,90.55,181.10
+ORD-00190,2026-11-13,North,Sports,Football,4,22.51,90.04
+ORD-00191,2026-11-13,West,Sports,Dumbbell Set,5,78.11,390.55
+ORD-00192,2026-11-13,North,Electronics,Bluetooth Speaker,5,59.52,297.60
+ORD-00193,2026-11-13,West,Clothing,Jeans,4,64.52,258.08
+ORD-00194,2026-11-13,North,Electronics,Smartphone,2,821.64,1643.28
+ORD-00195,2026-11-13,North,Groceries,Olive Oil,3,10.87,32.61
+ORD-00196,2026-11-13,North,Groceries,Olive Oil,3,10.07,30.21
+ORD-00197,2026-11-13,West,Sports,Yoga Mat,5,23.89,119.45
+ORD-00198,2026-11-13,North,Home & Garden,Table Lamp,3,41.49,124.47
+ORD-00199,2026-11-13,North,Clothing,Jeans,1,60.05,60.05
+ORD-00200,2026-11-13,South,Electronics,Laptop,3,903.69,2711.07
+ORD-00201,2026-11-13,East,Sports,Yoga Mat,1,24.76,24.76
+ORD-00202,2026-11-13,North,Sports,Running Shoes,5,109.08,545.40
+ORD-00203,2026-11-13,East,Home & Garden,Cordless Drill,1,117.25,117.25
+ORD-00204,2026-11-14,North,Clothing,T-Shirt,1,19.19,19.19
+ORD-00205,2026-11-14,North,Home & Garden,Plant Pot Set,2,33.19,66.38
+ORD-00206,2026-11-14,West,Home & Garden,Cordless Drill,2,109.46,218.92
+ORD-00207,2026-11-14,South,Sports,Dumbbell Set,4,77.90,311.60
+ORD-00208,2026-11-14,South,Groceries,Dark Chocolate,1,3.83,3.83
+ORD-00209,2026-11-14,South,Sports,Running Shoes,2,119.98,239.96
+ORD-00210,2026-11-14,East,Electronics,Wireless Headphones,1,118.51,118.51
+ORD-00211,2026-11-14,North,Groceries,Organic Coffee,2,12.72,25.44
+ORD-00212,2026-11-14,South,Electronics,Bluetooth Speaker,4,63.41,253.64
+ORD-00213,2026-11-14,North,Groceries,Organic Coffee,2,13.67,27.34
+ORD-00214,2026-11-14,West,Home & Garden,Table Lamp,2,41.89,83.78
+ORD-00215,2026-11-14,North,Clothing,Winter Jacket,1,119.06,119.06
+ORD-00216,2026-11-14,East,Clothing,T-Shirt,2,20.33,40.66
+ORD-00217,2026-11-14,North,Electronics,Bluetooth Speaker,1,61.39,61.39
+ORD-00218,2026-11-14,North,Electronics,Smartphone,1,809.60,809.60
+ORD-00219,2026-11-14,North,Home & Garden,Garden Hose,2,26.63,53.26
+ORD-00220,2026-11-14,East,Clothing,Jeans,2,57.47,114.94
+ORD-00221,2026-11-14,East,Home & Garden,Garden Hose,1,31.22,31.22
+ORD-00222,2026-11-14,South,Electronics,Wireless Headphones,2,123.12,246.24
+ORD-00223,2026-11-14,North,Clothing,Winter Jacket,2,121.66,243.32
+ORD-00224,2026-11-14,North,Electronics,Laptop,1,903.84,903.84
+ORD-00225,2026-11-14,North,Groceries,Organic Coffee,1,11.27,11.27
+ORD-00226,2026-11-14,South,Electronics,Bluetooth Speaker,1,56.52,56.52
+ORD-00227,2026-11-14,South,Clothing,Jeans,2,57.59,115.18
+ORD-00228,2026-11-14,North,Groceries,Pasta Pack,3,2.29,6.87
+ORD-00229,2026-11-14,South,Electronics,Wireless Headphones,2,138.34,276.68
+ORD-00230,2026-11-14,West,Sports,Football,1,21.07,21.07
+ORD-00231,2026-11-14,North,Electronics,Laptop,4,958.70,3834.80
+ORD-00232,2026-11-14,North,Groceries,Olive Oil,1,9.77,9.77
+ORD-00233,2026-11-14,North,Groceries,Pasta Pack,3,2.36,7.08
+ORD-00234,2026-11-14,East,Home & Garden,Table Lamp,1,48.65,48.65
+ORD-00235,2026-11-14,North,Groceries,Olive Oil,1,9.38,9.38
+ORD-00236,2026-11-14,South,Home & Garden,Garden Hose,3,27.13,81.39
+ORD-00237,2026-11-14,East,Sports,Football,4,22.80,91.20
+ORD-00238,2026-11-14,North,Groceries,Pasta Pack,2,2.68,5.36
+ORD-00239,2026-11-14,East,Electronics,Laptop,3,922.62,2767.86
+ORD-00240,2026-11-14,North,Clothing,T-Shirt,2,19.15,38.30
+ORD-00241,2026-11-14,North,Groceries,Organic Coffee,5,12.86,64.30
+ORD-00242,2026-11-14,East,Home & Garden,Cordless Drill,2,118.11,236.22
+ORD-00243,2026-11-14,North,Groceries,Dark Chocolate,2,4.22,8.44
+ORD-00244,2026-11-14,West,Home & Garden,Table Lamp,2,49.12,98.24
+ORD-00245,2026-11-14,North,Groceries,Organic Coffee,1,12.51,12.51
+ORD-00246,2026-11-14,North,Clothing,Sneakers,2,89.43,178.86
+ORD-00247,2026-11-14,East,Groceries,Dark Chocolate,1,3.83,3.83
+ORD-00248,2026-11-14,East,Groceries,Pasta Pack,1,2.28,2.28
+ORD-00249,2026-11-14,North,Clothing,Jeans,2,57.03,114.06
+ORD-00250,2026-11-14,North,Clothing,Sneakers,2,82.40,164.80
+ORD-00251,2026-11-14,West,Home & Garden,Plant Pot Set,2,36.13,72.26
+ORD-00252,2026-11-14,North,Sports,Yoga Mat,1,25.73,25.73
+ORD-00253,2026-11-14,East,Clothing,Jeans,1,64.32,64.32
+ORD-00254,2026-11-14,East,Electronics,Smartphone,1,743.86,743.86
+ORD-00255,2026-11-14,East,Home & Garden,Garden Hose,4,29.94,119.76
+ORD-00256,2026-11-14,East,Home & Garden,Table Lamp,3,41.96,125.88
+ORD-00257,2026-11-14,North,Groceries,Olive Oil,1,10.34,10.34
+ORD-00258,2026-11-14,East,Sports,Football,3,22.49,67.47
+ORD-00259,2026-11-14,South,Clothing,Jeans,3,56.75,170.25
+ORD-00260,2026-11-14,South,Groceries,Pasta Pack,2,2.59,5.18
+ORD-00261,2026-11-14,North,Sports,Football,1,22.01,22.01
+ORD-00262,2026-11-14,South,Electronics,Smartphone,1,858.61,858.61
+ORD-00263,2026-11-15,North,Clothing,T-Shirt,2,20.74,41.48
+ORD-00264,2026-11-15,North,Electronics,Smartphone,4,762.69,3050.76
+ORD-00265,2026-11-15,West,Clothing,Jeans,4,62.74,250.96
+ORD-00266,2026-11-15,West,Clothing,Sneakers,1,89.04,89.04
+ORD-00267,2026-11-15,East,Clothing,T-Shirt,1,19.18,19.18
+ORD-00268,2026-11-15,West,Clothing,Jeans,1,54.72,54.72
+ORD-00269,2026-11-15,East,Sports,Dumbbell Set,2,83.09,166.18
+ORD-00270,2026-11-15,South,Groceries,Organic Coffee,3,11.89,35.67
+ORD-00271,2026-11-15,North,Sports,Football,1,20.29,20.29
+ORD-00272,2026-11-15,North,Electronics,Laptop,2,923.98,1847.96
+ORD-00273,2026-11-15,South,Groceries,Dark Chocolate,1,3.98,3.98
+ORD-00274,2026-11-15,North,Clothing,Jeans,1,56.54,56.54
+ORD-00275,2026-11-15,West,Home & Garden,Table Lamp,1,46.48,46.48
+ORD-00276,2026-11-15,East,Electronics,Wireless Headphones,2,126.17,252.34
+ORD-00277,2026-11-15,North,Groceries,Pasta Pack,1,2.62,2.62
+ORD-00278,2026-11-15,North,Clothing,T-Shirt,3,20.98,62.94
+ORD-00279,2026-11-15,East,Electronics,Bluetooth Speaker,1,62.70,62.70
+ORD-00280,2026-11-15,North,Home & Garden,Cordless Drill,3,122.14,366.42
+ORD-00281,2026-11-15,East,Sports,Football,1,19.96,19.96
+ORD-00282,2026-11-15,West,Groceries,Pasta Pack,2,2.72,5.44
+ORD-00283,2026-11-15,North,Home & Garden,Plant Pot Set,2,30.85,61.70
+ORD-00284,2026-11-15,North,Groceries,Organic Coffee,1,13.41,13.41
+ORD-00285,2026-11-15,South,Clothing,Sneakers,4,93.33,373.32
+ORD-00286,2026-11-15,East,Groceries,Dark Chocolate,1,4.05,4.05
+ORD-00287,2026-11-15,East,Clothing,T-Shirt,1,20.80,20.80
+ORD-00288,2026-11-15,East,Groceries,Pasta Pack,1,2.41,2.41
+ORD-00289,2026-11-15,South,Clothing,Sneakers,1,83.07,83.07
+ORD-00290,2026-11-15,East,Sports,Running Shoes,1,112.53,112.53
+ORD-00291,2026-11-15,North,Groceries,Organic Coffee,2,11.44,22.88
+ORD-00292,2026-11-15,East,Groceries,Olive Oil,1,10.80,10.80
+ORD-00293,2026-11-15,East,Groceries,Organic Coffee,1,11.57,11.57
+ORD-00294,2026-11-15,West,Clothing,T-Shirt,2,20.32,40.64
+ORD-00295,2026-11-15,South,Clothing,T-Shirt,2,20.19,40.38
+ORD-00296,2026-11-15,North,Sports,Dumbbell Set,1,86.28,86.28
+ORD-00297,2026-11-15,South,Home & Garden,Garden Hose,1,27.62,27.62
+ORD-00298,2026-11-15,North,Groceries,Pasta Pack,5,2.60,13.00
+ORD-00299,2026-11-15,South,Electronics,Wireless Headphones,4,127.76,511.04
+ORD-00300,2026-11-15,South,Electronics,Bluetooth Speaker,2,60.98,121.96
+ORD-00301,2026-11-15,West,Clothing,Winter Jacket,2,138.07,276.14
+ORD-00302,2026-11-15,North,Home & Garden,Plant Pot Set,1,34.06,34.06
+ORD-00303,2026-11-15,North,Electronics,Laptop,2,813.83,1627.66
+ORD-00304,2026-11-15,North,Groceries,Olive Oil,1,10.12,10.12
+ORD-00305,2026-11-15,West,Groceries,Dark Chocolate,3,3.92,11.76
+ORD-00306,2026-11-15,East,Electronics,Bluetooth Speaker,1,60.68,60.68
+ORD-00307,2026-11-15,South,Clothing,Jeans,1,62.16,62.16
+ORD-00308,2026-11-15,North,Groceries,Organic Coffee,1,12.55,12.55
+ORD-00309,2026-11-15,West,Groceries,Olive Oil,4,9.60,38.40
+ORD-00310,2026-11-15,North,Groceries,Pasta Pack,5,2.35,11.75
+ORD-00311,2026-11-15,West,Home & Garden,Garden Hose,1,29.01,29.01
+ORD-00312,2026-11-15,West,Electronics,Bluetooth Speaker,2,63.04,126.08
+ORD-00313,2026-11-15,North,Electronics,Wireless Headphones,3,140.57,421.71
+ORD-00314,2026-11-15,West,Electronics,Laptop,1,920.24,920.24
+ORD-00315,2026-11-15,East,Home & Garden,Plant Pot Set,3,33.88,101.64
+ORD-00316,2026-11-15,South,Clothing,T-Shirt,1,20.65,20.65
+ORD-00317,2026-11-15,East,Home & Garden,Plant Pot Set,1,34.73,34.73
+ORD-00318,2026-11-15,North,Sports,Running Shoes,1,120.46,120.46
+ORD-00319,2026-11-15,South,Home & Garden,Plant Pot Set,1,32.24,32.24
+ORD-00320,2026-11-15,East,Electronics,Wireless Headphones,1,123.59,123.59
+ORD-00321,2026-11-15,East,Clothing,Jeans,4,62.70,250.80
+ORD-00322,2026-11-15,South,Electronics,Smartphone,2,798.72,1597.44
+ORD-00323,2026-11-15,South,Clothing,T-Shirt,1,18.27,18.27
+ORD-00324,2026-11-15,East,Clothing,Winter Jacket,1,117.36,117.36
+ORD-00325,2026-11-15,North,Groceries,Dark Chocolate,1,3.73,3.73
+ORD-00326,2026-11-16,North,Electronics,Bluetooth Speaker,3,61.68,185.04
+ORD-00327,2026-11-16,South,Clothing,Jeans,1,57.38,57.38
+ORD-00328,2026-11-16,East,Clothing,Winter Jacket,2,137.39,274.78
+ORD-00329,2026-11-16,North,Electronics,Wireless Headphones,3,126.26,378.78
+ORD-00330,2026-11-16,South,Groceries,Olive Oil,2,9.30,18.60
+ORD-00331,2026-11-16,South,Electronics,Smartphone,3,833.13,2499.39
+ORD-00332,2026-11-16,North,Electronics,Smartphone,2,771.51,1543.02
+ORD-00333,2026-11-16,South,Groceries,Pasta Pack,2,2.55,5.10
+ORD-00334,2026-11-16,North,Home & Garden,Plant Pot Set,1,33.83,33.83
+ORD-00335,2026-11-16,East,Electronics,Laptop,3,914.05,2742.15
+ORD-00336,2026-11-16,East,Sports,Yoga Mat,1,25.48,25.48
+ORD-00337,2026-11-16,North,Groceries,Olive Oil,2,10.34,20.68
+ORD-00338,2026-11-16,North,Home & Garden,Cordless Drill,2,110.62,221.24
+ORD-00339,2026-11-16,South,Groceries,Organic Coffee,1,11.73,11.73
+ORD-00340,2026-11-16,West,Clothing,Jeans,3,57.94,173.82
+ORD-00341,2026-11-16,South,Groceries,Organic Coffee,2,13.01,26.02
+ORD-00342,2026-11-16,North,Groceries,Dark Chocolate,1,3.92,3.92
+ORD-00343,2026-11-16,West,Groceries,Pasta Pack,2,2.52,5.04
+ORD-00344,2026-11-16,North,Sports,Running Shoes,1,112.42,112.42
+ORD-00345,2026-11-16,East,Home & Garden,Table Lamp,5,48.97,244.85
+ORD-00346,2026-11-16,West,Sports,Football,1,21.19,21.19
+ORD-00347,2026-11-16,South,Groceries,Pasta Pack,2,2.39,4.78
+ORD-00348,2026-11-16,West,Groceries,Dark Chocolate,5,4.15,20.75
+ORD-00349,2026-11-16,West,Clothing,Winter Jacket,1,140.75,140.75
+ORD-00350,2026-11-16,North,Sports,Football,3,20.74,62.22
+ORD-00351,2026-11-16,East,Home & Garden,Plant Pot Set,2,31.53,63.06
+ORD-00352,2026-11-16,South,Clothing,Jeans,1,60.63,60.63
+ORD-00353,2026-11-16,West,Sports,Yoga Mat,1,25.91,25.91
+ORD-00354,2026-11-16,West,Groceries,Olive Oil,4,9.72,38.88
+ORD-00355,2026-11-16,North,Home & Garden,Table Lamp,1,47.30,47.30
+ORD-00356,2026-11-16,East,Electronics,Wireless Headphones,1,132.93,132.93
+ORD-00357,2026-11-16,West,Groceries,Organic Coffee,1,13.53,13.53
+ORD-00358,2026-11-16,South,Electronics,Wireless Headphones,1,141.83,141.83
+ORD-00359,2026-11-16,South,Groceries,Pasta Pack,1,2.69,2.69
+ORD-00360,2026-11-16,South,Electronics,Bluetooth Speaker,5,56.46,282.30
+ORD-00361,2026-11-16,North,Home & Garden,Table Lamp,2,48.16,96.32
+ORD-00362,2026-11-16,East,Electronics,Smartphone,2,835.93,1671.86
+ORD-00363,2026-11-16,East,Electronics,Bluetooth Speaker,2,62.43,124.86
+ORD-00364,2026-11-17,North,Electronics,Laptop,2,957.79,1915.58
+ORD-00365,2026-11-17,West,Sports,Dumbbell Set,2,86.61,173.22
+ORD-00366,2026-11-17,West,Electronics,Laptop,3,851.45,2554.35
+ORD-00367,2026-11-17,North,Clothing,T-Shirt,1,18.95,18.95
+ORD-00368,2026-11-17,South,Sports,Football,1,21.15,21.15
+ORD-00369,2026-11-17,West,Groceries,Pasta Pack,2,2.60,5.20
+ORD-00370,2026-11-17,North,Clothing,Jeans,1,55.69,55.69
+ORD-00371,2026-11-17,South,Sports,Running Shoes,2,108.15,216.30
+ORD-00372,2026-11-17,East,Home & Garden,Table Lamp,2,47.36,94.72
+ORD-00373,2026-11-17,West,Groceries,Dark Chocolate,1,3.92,3.92
+ORD-00374,2026-11-17,North,Electronics,Smartphone,1,810.62,810.62
+ORD-00375,2026-11-17,South,Home & Garden,Garden Hose,2,30.05,60.10
+ORD-00376,2026-11-17,South,Groceries,Dark Chocolate,2,4.14,8.28
+ORD-00377,2026-11-17,North,Clothing,T-Shirt,2,20.13,40.26
+ORD-00378,2026-11-17,South,Electronics,Bluetooth Speaker,3,62.73,188.19
+ORD-00379,2026-11-17,North,Electronics,Bluetooth Speaker,2,61.36,122.72
+ORD-00380,2026-11-17,East,Groceries,Dark Chocolate,1,3.53,3.53
+ORD-00381,2026-11-17,South,Sports,Football,4,21.45,85.80
+ORD-00382,2026-11-17,East,Groceries,Dark Chocolate,2,3.80,7.60
+ORD-00383,2026-11-17,South,Home & Garden,Plant Pot Set,5,31.41,157.05
+ORD-00384,2026-11-17,West,Electronics,Smartphone,3,852.50,2557.50
+ORD-00385,2026-11-17,North,Home & Garden,Cordless Drill,3,119.76,359.28
+ORD-00386,2026-11-17,East,Clothing,Winter Jacket,4,120.96,483.84
+ORD-00387,2026-11-17,West,Electronics,Laptop,4,919.66,3678.64
+ORD-00388,2026-11-17,East,Clothing,T-Shirt,1,18.31,18.31
+ORD-00389,2026-11-17,South,Sports,Yoga Mat,1,23.72,23.72
+ORD-00390,2026-11-17,North,Home & Garden,Garden Hose,5,26.91,134.55
+ORD-00391,2026-11-17,West,Groceries,Pasta Pack,3,2.54,7.62
+ORD-00392,2026-11-17,South,Clothing,Jeans,2,64.73,129.46
+ORD-00393,2026-11-17,South,Clothing,Jeans,1,60.49,60.49
+ORD-00394,2026-11-17,South,Groceries,Dark Chocolate,1,4.12,4.12
+ORD-00395,2026-11-17,North,Electronics,Laptop,2,842.16,1684.32
+ORD-00396,2026-11-17,South,Clothing,Jeans,4,62.61,250.44
+ORD-00397,2026-11-17,North,Groceries,Olive Oil,1,9.68,9.68
+ORD-00398,2026-11-17,East,Electronics,Laptop,1,961.41,961.41
+ORD-00399,2026-11-17,North,Electronics,Bluetooth Speaker,2,57.55,115.10
+ORD-00400,2026-11-17,North,Electronics,Smartphone,3,795.71,2387.13
+ORD-00401,2026-11-17,East,Groceries,Organic Coffee,1,11.78,11.78
+ORD-00402,2026-11-17,East,Sports,Football,2,23.82,47.64
+ORD-00403,2026-11-17,South,Clothing,Jeans,3,59.61,178.83
+ORD-00404,2026-11-17,West,Home & Garden,Plant Pot Set,1,32.70,32.70
+ORD-00405,2026-11-17,North,Home & Garden,Cordless Drill,1,125.23,125.23
+ORD-00406,2026-11-17,North,Clothing,T-Shirt,1,20.15,20.15
+ORD-00407,2026-11-18,North,Clothing,Sneakers,1,85.35,85.35
+ORD-00408,2026-11-18,East,Home & Garden,Table Lamp,2,44.99,89.98
+ORD-00409,2026-11-18,South,Clothing,Sneakers,2,97.30,194.60
+ORD-00410,2026-11-18,South,Electronics,Bluetooth Speaker,2,55.10,110.20
+ORD-00411,2026-11-18,North,Groceries,Organic Coffee,3,12.56,37.68
+ORD-00412,2026-11-18,West,Groceries,Organic Coffee,1,13.16,13.16
+ORD-00413,2026-11-18,North,Clothing,Jeans,2,53.21,106.42
+ORD-00414,2026-11-18,South,Home & Garden,Cordless Drill,1,122.79,122.79
+ORD-00415,2026-11-18,West,Clothing,T-Shirt,1,20.02,20.02
+ORD-00416,2026-11-18,North,Electronics,Laptop,4,954.05,3816.20
+ORD-00417,2026-11-18,North,Electronics,Smartphone,2,757.61,1515.22
+ORD-00418,2026-11-18,South,Clothing,Sneakers,5,81.51,407.55
+ORD-00419,2026-11-18,North,Clothing,Jeans,3,56.64,169.92
+ORD-00420,2026-11-18,South,Groceries,Organic Coffee,1,11.48,11.48
+ORD-00421,2026-11-18,West,Electronics,Wireless Headphones,1,134.23,134.23
+ORD-00422,2026-11-18,North,Sports,Running Shoes,3,111.45,334.35
+ORD-00423,2026-11-18,East,Home & Garden,Garden Hose,4,27.43,109.72
+ORD-00424,2026-11-18,West,Home & Garden,Plant Pot Set,1,30.92,30.92
+ORD-00425,2026-11-18,North,Groceries,Organic Coffee,3,11.70,35.10
+ORD-00426,2026-11-18,South,Electronics,Smartphone,2,839.31,1678.62
+ORD-00427,2026-11-18,West,Electronics,Smartphone,2,809.22,1618.44
+ORD-00428,2026-11-18,East,Sports,Running Shoes,3,107.44,322.32
+ORD-00429,2026-11-18,North,Sports,Yoga Mat,5,25.00,125.00
+ORD-00430,2026-11-18,West,Clothing,T-Shirt,3,19.27,57.81
+ORD-00431,2026-11-18,West,Clothing,Winter Jacket,1,116.86,116.86
+ORD-00432,2026-11-18,North,Home & Garden,Plant Pot Set,1,34.36,34.36
+ORD-00433,2026-11-18,East,Home & Garden,Cordless Drill,2,109.14,218.28
+ORD-00434,2026-11-18,East,Sports,Yoga Mat,1,23.84,23.84
+ORD-00435,2026-11-18,North,Electronics,Laptop,1,866.04,866.04
+ORD-00436,2026-11-18,North,Clothing,Winter Jacket,1,135.74,135.74
+ORD-00437,2026-11-18,South,Clothing,Sneakers,1,81.94,81.94
+ORD-00438,2026-11-18,South,Home & Garden,Plant Pot Set,1,36.47,36.47
+ORD-00439,2026-11-18,South,Sports,Dumbbell Set,1,80.14,80.14
+ORD-00440,2026-11-18,North,Electronics,Bluetooth Speaker,1,56.27,56.27
+ORD-00441,2026-11-18,North,Clothing,Winter Jacket,1,128.59,128.59
+ORD-00442,2026-11-18,North,Clothing,Sneakers,1,90.67,90.67
+ORD-00443,2026-11-18,West,Clothing,Sneakers,2,86.01,172.02
+ORD-00444,2026-11-18,East,Clothing,Winter Jacket,3,127.21,381.63
+ORD-00445,2026-11-19,North,Home & Garden,Plant Pot Set,4,32.78,131.12
+ORD-00446,2026-11-19,East,Clothing,Sneakers,1,97.34,97.34
+ORD-00447,2026-11-19,East,Home & Garden,Table Lamp,1,43.43,43.43
+ORD-00448,2026-11-19,East,Clothing,Jeans,2,60.09,120.18
+ORD-00449,2026-11-19,East,Home & Garden,Cordless Drill,1,129.54,129.54
+ORD-00450,2026-11-19,South,Groceries,Organic Coffee,3,13.30,39.90
+ORD-00451,2026-11-19,East,Home & Garden,Plant Pot Set,2,32.25,64.50
+ORD-00452,2026-11-19,East,Groceries,Organic Coffee,2,12.37,24.74
+ORD-00453,2026-11-19,North,Home & Garden,Cordless Drill,3,120.04,360.12
+ORD-00454,2026-11-19,East,Groceries,Organic Coffee,1,11.52,11.52
+ORD-00455,2026-11-19,East,Electronics,Wireless Headphones,2,130.63,261.26
+ORD-00456,2026-11-19,North,Groceries,Pasta Pack,1,2.73,2.73
+ORD-00457,2026-11-19,East,Clothing,Jeans,1,58.36,58.36
+ORD-00458,2026-11-19,North,Home & Garden,Table Lamp,1,43.60,43.60
+ORD-00459,2026-11-19,North,Clothing,T-Shirt,4,18.37,73.48
+ORD-00460,2026-11-19,North,Clothing,Sneakers,2,94.06,188.12
+ORD-00461,2026-11-19,West,Electronics,Laptop,1,866.44,866.44
+ORD-00462,2026-11-19,North,Electronics,Bluetooth Speaker,2,60.75,121.50
+ORD-00463,2026-11-19,North,Groceries,Olive Oil,2,9.93,19.86
+ORD-00464,2026-11-19,North,Clothing,Sneakers,1,84.23,84.23
+ORD-00465,2026-11-19,West,Sports,Football,3,21.54,64.62
+ORD-00466,2026-11-19,North,Clothing,Sneakers,2,87.02,174.04
+ORD-00467,2026-11-19,South,Sports,Yoga Mat,3,25.39,76.17
+ORD-00468,2026-11-19,West,Clothing,Jeans,1,58.50,58.50
+ORD-00469,2026-11-19,East,Home & Garden,Plant Pot Set,2,34.66,69.32
+ORD-00470,2026-11-19,East,Clothing,Sneakers,3,91.09,273.27
+ORD-00471,2026-11-19,North,Clothing,T-Shirt,1,20.58,20.58
+ORD-00472,2026-11-19,South,Electronics,Bluetooth Speaker,2,61.28,122.56
+ORD-00473,2026-11-19,South,Electronics,Laptop,2,885.16,1770.32
+ORD-00474,2026-11-19,North,Groceries,Olive Oil,2,10.01,20.02
+ORD-00475,2026-11-19,West,Clothing,Sneakers,3,91.13,273.39
+ORD-00476,2026-11-19,South,Home & Garden,Table Lamp,5,47.84,239.20
+ORD-00477,2026-11-19,South,Home & Garden,Cordless Drill,3,116.99,350.97
+ORD-00478,2026-11-19,North,Electronics,Wireless Headphones,1,136.63,136.63
+ORD-00479,2026-11-19,East,Clothing,Winter Jacket,2,120.44,240.88
+ORD-00480,2026-11-19,South,Sports,Yoga Mat,1,25.36,25.36
+ORD-00481,2026-11-19,North,Groceries,Organic Coffee,1,13.15,13.15
+ORD-00482,2026-11-19,South,Clothing,Jeans,5,56.61,283.05
+ORD-00483,2026-11-19,East,Clothing,T-Shirt,5,19.66,98.30
+ORD-00484,2026-11-19,South,Clothing,Winter Jacket,2,138.32,276.64
+ORD-00485,2026-11-19,South,Home & Garden,Table Lamp,3,47.82,143.46
+ORD-00486,2026-11-20,North,Home & Garden,Table Lamp,2,43.41,86.82
+ORD-00487,2026-11-20,South,Clothing,T-Shirt,3,18.45,55.35
+ORD-00488,2026-11-20,West,Electronics,Bluetooth Speaker,1,63.33,63.33
+ORD-00489,2026-11-20,East,Clothing,Winter Jacket,3,137.47,412.41
+ORD-00490,2026-11-20,North,Home & Garden,Plant Pot Set,1,34.87,34.87
+ORD-00491,2026-11-20,East,Groceries,Organic Coffee,3,12.26,36.78
+ORD-00492,2026-11-20,North,Groceries,Dark Chocolate,1,4.25,4.25
+ORD-00493,2026-11-20,East,Sports,Yoga Mat,2,26.15,52.30
+ORD-00494,2026-11-20,West,Clothing,T-Shirt,1,21.08,21.08
+ORD-00495,2026-11-20,North,Groceries,Dark Chocolate,3,3.72,11.16
+ORD-00496,2026-11-20,East,Home & Garden,Cordless Drill,4,125.86,503.44
+ORD-00497,2026-11-20,North,Electronics,Laptop,4,812.03,3248.12
+ORD-00498,2026-11-20,North,Clothing,Sneakers,2,83.70,167.40
+ORD-00499,2026-11-20,North,Sports,Dumbbell Set,4,84.92,339.68
+ORD-00500,2026-11-20,North,Clothing,T-Shirt,4,19.39,77.56
+ORD-00501,2026-11-20,South,Clothing,Winter Jacket,3,134.83,404.49
+ORD-00502,2026-11-20,North,Electronics,Wireless Headphones,2,116.13,232.26
+ORD-00503,2026-11-20,West,Clothing,Sneakers,2,80.27,160.54
+ORD-00504,2026-11-20,North,Groceries,Dark Chocolate,2,4.05,8.10
+ORD-00505,2026-11-20,North,Electronics,Wireless Headphones,1,118.76,118.76
+ORD-00506,2026-11-20,North,Clothing,Jeans,2,60.67,121.34
+ORD-00507,2026-11-20,East,Home & Garden,Table Lamp,2,44.46,88.92
+ORD-00508,2026-11-20,North,Electronics,Laptop,1,919.87,919.87
+ORD-00509,2026-11-20,South,Groceries,Olive Oil,2,10.40,20.80
+ORD-00510,2026-11-20,East,Groceries,Pasta Pack,1,2.65,2.65
+ORD-00511,2026-11-20,West,Clothing,Winter Jacket,2,136.20,272.40
+ORD-00512,2026-11-20,North,Sports,Running Shoes,2,103.52,207.04
+ORD-00513,2026-11-20,North,Clothing,T-Shirt,3,21.03,63.09
+ORD-00514,2026-11-20,South,Clothing,Jeans,2,59.00,118.00
+ORD-00515,2026-11-20,West,Groceries,Pasta Pack,1,2.72,2.72
+ORD-00516,2026-11-20,South,Home & Garden,Plant Pot Set,1,34.32,34.32
+ORD-00517,2026-11-20,North,Groceries,Organic Coffee,1,11.29,11.29
+ORD-00518,2026-11-20,North,Electronics,Wireless Headphones,1,140.58,140.58
+ORD-00519,2026-11-20,East,Sports,Football,1,21.66,21.66
+ORD-00520,2026-11-20,South,Home & Garden,Table Lamp,1,43.00,43.00
+ORD-00521,2026-11-20,East,Electronics,Smartphone,1,804.82,804.82
+ORD-00522,2026-11-20,West,Groceries,Organic Coffee,1,12.03,12.03
+ORD-00523,2026-11-20,South,Clothing,Jeans,1,54.12,54.12
+ORD-00524,2026-11-20,North,Home & Garden,Plant Pot Set,2,35.13,70.26
+ORD-00525,2026-11-20,West,Electronics,Smartphone,1,831.20,831.20
+ORD-00526,2026-11-20,East,Home & Garden,Plant Pot Set,1,31.74,31.74
+ORD-00527,2026-11-20,West,Clothing,T-Shirt,1,20.98,20.98
+ORD-00528,2026-11-20,East,Clothing,T-Shirt,5,18.96,94.80
+ORD-00529,2026-11-20,North,Home & Garden,Plant Pot Set,3,30.98,92.94
+ORD-00530,2026-11-20,North,Electronics,Wireless Headphones,2,139.17,278.34
+ORD-00531,2026-11-21,North,Sports,Yoga Mat,3,22.72,68.16
+ORD-00532,2026-11-21,West,Home & Garden,Cordless Drill,1,129.00,129.00
+ORD-00533,2026-11-21,West,Electronics,Laptop,1,849.47,849.47
+ORD-00534,2026-11-21,East,Clothing,T-Shirt,1,20.18,20.18
+ORD-00535,2026-11-21,West,Electronics,Smartphone,5,847.63,4238.15
+ORD-00536,2026-11-21,North,Electronics,Laptop,3,964.81,2894.43
+ORD-00537,2026-11-21,South,Electronics,Laptop,1,810.53,810.53
+ORD-00538,2026-11-21,South,Clothing,Jeans,2,58.57,117.14
+ORD-00539,2026-11-21,East,Sports,Dumbbell Set,2,82.67,165.34
+ORD-00540,2026-11-21,East,Electronics,Laptop,2,813.40,1626.80
+ORD-00541,2026-11-21,East,Sports,Yoga Mat,1,27.25,27.25
+ORD-00542,2026-11-21,North,Groceries,Pasta Pack,2,2.30,4.60
+ORD-00543,2026-11-21,North,Home & Garden,Garden Hose,1,31.74,31.74
+ORD-00544,2026-11-21,East,Electronics,Smartphone,2,862.49,1724.98
+ORD-00545,2026-11-21,East,Clothing,T-Shirt,2,20.22,40.44
+ORD-00546,2026-11-21,North,Clothing,T-Shirt,5,19.64,98.20
+ORD-00547,2026-11-21,West,Clothing,Winter Jacket,1,139.99,139.99
+ORD-00548,2026-11-21,North,Clothing,Sneakers,1,84.94,84.94
+ORD-00549,2026-11-21,South,Sports,Yoga Mat,1,23.28,23.28
+ORD-00550,2026-11-21,North,Clothing,Winter Jacket,1,140.99,140.99
+ORD-00551,2026-11-21,North,Clothing,T-Shirt,3,18.27,54.81
+ORD-00552,2026-11-21,North,Sports,Yoga Mat,3,23.58,70.74
+ORD-00553,2026-11-21,North,Sports,Running Shoes,1,107.72,107.72
+ORD-00554,2026-11-21,South,Groceries,Olive Oil,1,8.97,8.97
+ORD-00555,2026-11-21,East,Sports,Dumbbell Set,1,72.60,72.60
+ORD-00556,2026-11-21,North,Electronics,Wireless Headphones,5,137.52,687.60
+ORD-00557,2026-11-21,North,Groceries,Pasta Pack,4,2.59,10.36
+ORD-00558,2026-11-21,West,Home & Garden,Garden Hose,1,26.23,26.23
+ORD-00559,2026-11-21,West,Clothing,Jeans,3,54.19,162.57
+ORD-00560,2026-11-21,South,Electronics,Laptop,4,818.20,3272.80
+ORD-00561,2026-11-21,North,Sports,Football,2,19.93,39.86
+ORD-00562,2026-11-21,North,Electronics,Smartphone,1,763.04,763.04
+ORD-00563,2026-11-21,West,Home & Garden,Table Lamp,2,46.33,92.66
+ORD-00564,2026-11-21,North,Home & Garden,Garden Hose,1,27.72,27.72
+ORD-00565,2026-11-21,East,Groceries,Olive Oil,3,10.16,30.48
+ORD-00566,2026-11-21,North,Groceries,Pasta Pack,3,2.49,7.47
+ORD-00567,2026-11-21,North,Home & Garden,Plant Pot Set,1,33.24,33.24
+ORD-00568,2026-11-21,South,Electronics,Bluetooth Speaker,5,53.79,268.95
+ORD-00569,2026-11-21,East,Sports,Dumbbell Set,1,86.49,86.49
+ORD-00570,2026-11-21,South,Clothing,T-Shirt,4,20.95,83.80
+ORD-00571,2026-11-21,West,Groceries,Dark Chocolate,3,3.79,11.37
+ORD-00572,2026-11-21,West,Electronics,Bluetooth Speaker,2,62.61,125.22
+ORD-00573,2026-11-21,South,Electronics,Bluetooth Speaker,2,64.28,128.56
+ORD-00574,2026-11-21,North,Electronics,Laptop,1,906.57,906.57
+ORD-00575,2026-11-21,North,Electronics,Smartphone,2,722.28,1444.56
+ORD-00576,2026-11-21,West,Home & Garden,Table Lamp,1,43.57,43.57
+ORD-00577,2026-11-21,West,Groceries,Organic Coffee,2,11.30,22.60
+ORD-00578,2026-11-21,West,Sports,Running Shoes,1,120.13,120.13
+ORD-00579,2026-11-21,West,Clothing,T-Shirt,1,19.25,19.25
+ORD-00580,2026-11-21,East,Sports,Football,5,23.28,116.40
+ORD-00581,2026-11-21,North,Electronics,Bluetooth Speaker,2,55.73,111.46
+ORD-00582,2026-11-22,West,Clothing,Winter Jacket,2,119.39,238.78
+ORD-00583,2026-11-22,South,Groceries,Dark Chocolate,3,4.17,12.51
+ORD-00584,2026-11-22,North,Electronics,Bluetooth Speaker,5,63.97,319.85
+ORD-00585,2026-11-22,North,Home & Garden,Cordless Drill,3,110.45,331.35
+ORD-00586,2026-11-22,West,Groceries,Olive Oil,5,10.17,50.85
+ORD-00587,2026-11-22,North,Sports,Running Shoes,1,108.83,108.83
+ORD-00588,2026-11-22,North,Electronics,Bluetooth Speaker,2,62.39,124.78
+ORD-00589,2026-11-22,South,Clothing,Sneakers,4,97.35,389.40
+ORD-00590,2026-11-22,West,Clothing,Sneakers,2,81.91,163.82
+ORD-00591,2026-11-22,West,Sports,Dumbbell Set,1,73.67,73.67
+ORD-00592,2026-11-22,North,Clothing,Winter Jacket,1,122.84,122.84
+ORD-00593,2026-11-22,West,Groceries,Olive Oil,2,10.36,20.72
+ORD-00594,2026-11-22,East,Electronics,Laptop,1,935.77,935.77
+ORD-00595,2026-11-22,North,Home & Garden,Cordless Drill,1,110.84,110.84
+ORD-00596,2026-11-22,North,Electronics,Bluetooth Speaker,1,60.90,60.90
+ORD-00597,2026-11-22,South,Clothing,Sneakers,1,82.83,82.83
+ORD-00598,2026-11-22,North,Clothing,Sneakers,1,83.65,83.65
+ORD-00599,2026-11-22,East,Clothing,T-Shirt,1,19.79,19.79
+ORD-00600,2026-11-22,North,Home & Garden,Plant Pot Set,2,31.22,62.44
+ORD-00601,2026-11-22,South,Groceries,Pasta Pack,1,2.34,2.34
+ORD-00602,2026-11-22,East,Clothing,Winter Jacket,1,130.66,130.66
+ORD-00603,2026-11-22,East,Electronics,Bluetooth Speaker,1,62.64,62.64
+ORD-00604,2026-11-22,South,Clothing,T-Shirt,3,21.26,63.78
+ORD-00605,2026-11-22,North,Home & Garden,Cordless Drill,1,120.73,120.73
+ORD-00606,2026-11-22,West,Clothing,T-Shirt,4,19.91,79.64
+ORD-00607,2026-11-22,North,Sports,Dumbbell Set,3,73.00,219.00
+ORD-00608,2026-11-22,South,Groceries,Olive Oil,1,10.51,10.51
+ORD-00609,2026-11-22,North,Groceries,Dark Chocolate,3,3.67,11.01
+ORD-00610,2026-11-22,North,Home & Garden,Plant Pot Set,4,36.79,147.16
+ORD-00611,2026-11-22,South,Clothing,Sneakers,3,89.93,269.79
+ORD-00612,2026-11-22,South,Groceries,Organic Coffee,2,13.22,26.44
+ORD-00613,2026-11-22,East,Clothing,Sneakers,2,82.76,165.52
+ORD-00614,2026-11-22,North,Groceries,Organic Coffee,2,13.56,27.12
+ORD-00615,2026-11-22,East,Clothing,Winter Jacket,1,138.75,138.75
+ORD-00616,2026-11-22,North,Home & Garden,Cordless Drill,1,107.99,107.99
+ORD-00617,2026-11-22,North,Home & Garden,Cordless Drill,4,108.02,432.08
+ORD-00618,2026-11-22,North,Clothing,Sneakers,4,96.49,385.96
+ORD-00619,2026-11-22,West,Groceries,Pasta Pack,3,2.41,7.23
+ORD-00620,2026-11-22,South,Sports,Dumbbell Set,5,73.22,366.10
+ORD-00621,2026-11-22,North,Groceries,Pasta Pack,2,2.61,5.22
+ORD-00622,2026-11-22,West,Clothing,Sneakers,3,93.29,279.87
+ORD-00623,2026-11-22,South,Groceries,Olive Oil,2,9.04,18.08
+ORD-00624,2026-11-22,North,Groceries,Organic Coffee,4,11.68,46.72
+ORD-00625,2026-11-22,East,Electronics,Wireless Headphones,4,127.88,511.52
+ORD-00626,2026-11-22,North,Clothing,Sneakers,2,89.09,178.18
+ORD-00627,2026-11-22,West,Electronics,Bluetooth Speaker,1,58.87,58.87
+ORD-00628,2026-11-22,North,Home & Garden,Plant Pot Set,3,32.94,98.82
+ORD-00629,2026-11-22,North,Groceries,Organic Coffee,1,11.96,11.96
+ORD-00630,2026-11-22,East,Home & Garden,Table Lamp,2,48.21,96.42
+ORD-00631,2026-11-22,West,Clothing,Sneakers,3,89.24,267.72
+ORD-00632,2026-11-22,East,Sports,Football,2,23.81,47.62
+ORD-00633,2026-11-22,East,Electronics,Bluetooth Speaker,4,60.28,241.12
+ORD-00634,2026-11-22,North,Sports,Running Shoes,1,108.32,108.32
+ORD-00635,2026-11-22,East,Clothing,Sneakers,2,85.48,170.96
+ORD-00636,2026-11-23,West,Home & Garden,Garden Hose,2,29.07,58.14
+ORD-00637,2026-11-23,North,Clothing,Winter Jacket,1,123.80,123.80
+ORD-00638,2026-11-23,East,Groceries,Pasta Pack,1,2.68,2.68
+ORD-00639,2026-11-23,North,Groceries,Pasta Pack,2,2.34,4.68
+ORD-00640,2026-11-23,East,Electronics,Laptop,2,927.86,1855.72
+ORD-00641,2026-11-23,South,Sports,Running Shoes,1,104.71,104.71
+ORD-00642,2026-11-23,East,Electronics,Smartphone,2,773.94,1547.88
+ORD-00643,2026-11-23,South,Home & Garden,Cordless Drill,2,128.68,257.36
+ORD-00644,2026-11-23,East,Groceries,Olive Oil,2,9.49,18.98
+ORD-00645,2026-11-23,East,Sports,Dumbbell Set,4,86.06,344.24
+ORD-00646,2026-11-23,East,Clothing,Jeans,1,61.88,61.88
+ORD-00647,2026-11-23,North,Clothing,Winter Jacket,2,131.21,262.42
+ORD-00648,2026-11-23,North,Electronics,Wireless Headphones,1,128.28,128.28
+ORD-00649,2026-11-23,North,Sports,Running Shoes,4,108.09,432.36
+ORD-00650,2026-11-23,West,Groceries,Pasta Pack,2,2.45,4.90
+ORD-00651,2026-11-23,North,Clothing,Winter Jacket,1,138.35,138.35
+ORD-00652,2026-11-23,South,Clothing,Jeans,1,56.80,56.80
+ORD-00653,2026-11-23,East,Electronics,Smartphone,1,811.19,811.19
+ORD-00654,2026-11-23,South,Sports,Dumbbell Set,2,80.81,161.62
+ORD-00655,2026-11-23,East,Groceries,Dark Chocolate,2,3.51,7.02
+ORD-00656,2026-11-23,North,Groceries,Pasta Pack,2,2.63,5.26
+ORD-00657,2026-11-23,North,Electronics,Smartphone,4,755.26,3021.04
+ORD-00658,2026-11-23,North,Electronics,Bluetooth Speaker,3,55.07,165.21
+ORD-00659,2026-11-23,North,Clothing,Winter Jacket,2,127.29,254.58
+ORD-00660,2026-11-23,West,Groceries,Dark Chocolate,1,3.79,3.79
+ORD-00661,2026-11-23,West,Groceries,Dark Chocolate,1,3.52,3.52
+ORD-00662,2026-11-23,North,Electronics,Wireless Headphones,1,131.31,131.31
+ORD-00663,2026-11-23,East,Sports,Yoga Mat,2,24.38,48.76
+ORD-00664,2026-11-23,North,Home & Garden,Garden Hose,2,29.94,59.88
+ORD-00665,2026-11-23,North,Sports,Football,1,21.75,21.75
+ORD-00666,2026-11-23,North,Sports,Dumbbell Set,2,82.08,164.16
+ORD-00667,2026-11-23,South,Sports,Running Shoes,2,112.70,225.40
+ORD-00668,2026-11-23,South,Groceries,Organic Coffee,3,11.96,35.88
+ORD-00669,2026-11-23,North,Home & Garden,Plant Pot Set,5,36.25,181.25
+ORD-00670,2026-11-23,North,Clothing,Jeans,2,53.56,107.12
+ORD-00671,2026-11-23,North,Groceries,Pasta Pack,1,2.37,2.37
+ORD-00672,2026-11-23,South,Electronics,Laptop,1,835.92,835.92
+ORD-00673,2026-11-23,South,Sports,Yoga Mat,2,27.02,54.04
+ORD-00674,2026-11-23,North,Groceries,Pasta Pack,1,2.48,2.48
+ORD-00675,2026-11-23,South,Electronics,Bluetooth Speaker,2,57.35,114.70
+ORD-00676,2026-11-23,East,Electronics,Wireless Headphones,1,116.35,116.35
+ORD-00677,2026-11-23,East,Clothing,Sneakers,1,97.10,97.10
+ORD-00678,2026-11-23,West,Clothing,Winter Jacket,1,120.82,120.82
+ORD-00679,2026-11-23,South,Clothing,Sneakers,2,92.38,184.76
+ORD-00680,2026-11-23,North,Groceries,Olive Oil,2,9.13,18.26
+ORD-00681,2026-11-23,South,Groceries,Olive Oil,4,9.12,36.48
+ORD-00682,2026-11-23,North,Home & Garden,Cordless Drill,1,111.41,111.41
+ORD-00683,2026-11-23,West,Electronics,Smartphone,2,796.30,1592.60
+ORD-00684,2026-11-24,East,Clothing,T-Shirt,1,18.95,18.95
+ORD-00685,2026-11-24,North,Sports,Dumbbell Set,2,86.55,173.10
+ORD-00686,2026-11-24,South,Home & Garden,Garden Hose,2,28.61,57.22
+ORD-00687,2026-11-24,West,Sports,Football,3,20.45,61.35
+ORD-00688,2026-11-24,West,Home & Garden,Garden Hose,1,29.83,29.83
+ORD-00689,2026-11-24,North,Groceries,Olive Oil,2,9.06,18.12
+ORD-00690,2026-11-24,North,Groceries,Organic Coffee,2,12.52,25.04
+ORD-00691,2026-11-24,South,Groceries,Organic Coffee,3,12.40,37.20
+ORD-00692,2026-11-24,East,Groceries,Dark Chocolate,5,3.76,18.80
+ORD-00693,2026-11-24,North,Electronics,Laptop,2,883.24,1766.48
+ORD-00694,2026-11-24,East,Electronics,Bluetooth Speaker,2,63.60,127.20
+ORD-00695,2026-11-24,North,Clothing,Winter Jacket,1,125.47,125.47
+ORD-00696,2026-11-24,South,Clothing,Sneakers,1,92.86,92.86
+ORD-00697,2026-11-24,East,Electronics,Smartphone,1,719.45,719.45
+ORD-00698,2026-11-24,North,Groceries,Pasta Pack,1,2.60,2.60
+ORD-00699,2026-11-24,North,Electronics,Laptop,2,828.33,1656.66
+ORD-00700,2026-11-24,North,Groceries,Dark Chocolate,3,3.68,11.04
+ORD-00701,2026-11-24,East,Clothing,Sneakers,2,80.93,161.86
+ORD-00702,2026-11-24,South,Electronics,Laptop,2,891.34,1782.68
+ORD-00703,2026-11-24,West,Groceries,Organic Coffee,1,12.58,12.58
+ORD-00704,2026-11-24,West,Groceries,Dark Chocolate,3,4.23,12.69
+ORD-00705,2026-11-24,South,Sports,Dumbbell Set,1,82.64,82.64
+ORD-00706,2026-11-24,West,Home & Garden,Plant Pot Set,1,34.03,34.03
+ORD-00707,2026-11-24,West,Groceries,Olive Oil,5,9.45,47.25
+ORD-00708,2026-11-24,West,Clothing,Jeans,2,54.73,109.46
+ORD-00709,2026-11-24,East,Home & Garden,Plant Pot Set,4,35.44,141.76
+ORD-00710,2026-11-24,North,Electronics,Bluetooth Speaker,4,61.20,244.80
+ORD-00711,2026-11-24,North,Sports,Dumbbell Set,2,79.06,158.12
+ORD-00712,2026-11-24,West,Electronics,Bluetooth Speaker,2,59.73,119.46
+ORD-00713,2026-11-24,North,Sports,Running Shoes,1,118.30,118.30
+ORD-00714,2026-11-24,North,Electronics,Laptop,2,835.23,1670.46
+ORD-00715,2026-11-24,North,Sports,Dumbbell Set,2,86.64,173.28
+ORD-00716,2026-11-24,North,Electronics,Bluetooth Speaker,2,55.51,111.02
+ORD-00717,2026-11-24,North,Clothing,Jeans,2,61.86,123.72
+ORD-00718,2026-11-24,South,Groceries,Pasta Pack,1,2.60,2.60
+ORD-00719,2026-11-24,East,Clothing,Winter Jacket,1,141.02,141.02
+ORD-00720,2026-11-24,East,Electronics,Laptop,4,958.33,3833.32
+ORD-00721,2026-11-24,North,Sports,Dumbbell Set,5,83.36,416.80
+ORD-00722,2026-11-24,South,Electronics,Wireless Headphones,1,120.92,120.92
+ORD-00723,2026-11-24,North,Clothing,Sneakers,1,85.07,85.07
+ORD-00724,2026-11-24,North,Groceries,Organic Coffee,2,12.08,24.16
+ORD-00725,2026-11-24,East,Electronics,Bluetooth Speaker,3,60.14,180.42
+ORD-00726,2026-11-24,North,Groceries,Pasta Pack,2,2.50,5.00
+ORD-00727,2026-11-24,South,Groceries,Pasta Pack,5,2.51,12.55
+ORD-00728,2026-11-24,North,Groceries,Olive Oil,2,9.73,19.46
+ORD-00729,2026-11-24,North,Clothing,Jeans,1,60.93,60.93
+ORD-00730,2026-11-24,West,Groceries,Dark Chocolate,3,4.29,12.87
+ORD-00731,2026-11-25,East,Electronics,Bluetooth Speaker,4,58.36,233.44
+ORD-00732,2026-11-25,West,Home & Garden,Garden Hose,1,30.06,30.06
+ORD-00733,2026-11-25,North,Groceries,Dark Chocolate,2,3.71,7.42
+ORD-00734,2026-11-25,South,Home & Garden,Plant Pot Set,2,34.10,68.20
+ORD-00735,2026-11-25,North,Clothing,Jeans,1,56.88,56.88
+ORD-00736,2026-11-25,East,Groceries,Organic Coffee,1,12.82,12.82
+ORD-00737,2026-11-25,West,Electronics,Laptop,1,959.35,959.35
+ORD-00738,2026-11-25,East,Groceries,Dark Chocolate,4,4.01,16.04
+ORD-00739,2026-11-25,North,Electronics,Laptop,1,937.99,937.99
+ORD-00740,2026-11-25,North,Electronics,Bluetooth Speaker,2,59.69,119.38
+ORD-00741,2026-11-25,North,Clothing,Sneakers,1,88.13,88.13
+ORD-00742,2026-11-25,East,Clothing,T-Shirt,2,20.04,40.08
+ORD-00743,2026-11-25,West,Sports,Yoga Mat,1,26.00,26.00
+ORD-00744,2026-11-25,West,Electronics,Bluetooth Speaker,1,60.26,60.26
+ORD-00745,2026-11-25,North,Clothing,T-Shirt,2,19.80,39.60
+ORD-00746,2026-11-25,East,Clothing,Winter Jacket,1,140.87,140.87
+ORD-00747,2026-11-25,West,Groceries,Pasta Pack,1,2.73,2.73
+ORD-00748,2026-11-25,South,Electronics,Wireless Headphones,2,116.23,232.46
+ORD-00749,2026-11-25,East,Groceries,Pasta Pack,3,2.36,7.08
+ORD-00750,2026-11-25,West,Electronics,Smartphone,1,744.82,744.82
+ORD-00751,2026-11-25,North,Electronics,Smartphone,2,826.32,1652.64
+ORD-00752,2026-11-25,East,Sports,Football,1,22.64,22.64
+ORD-00753,2026-11-25,North,Clothing,Jeans,2,61.66,123.32
+ORD-00754,2026-11-25,West,Electronics,Smartphone,2,735.09,1470.18
+ORD-00755,2026-11-25,East,Clothing,Sneakers,2,85.94,171.88
+ORD-00756,2026-11-25,North,Electronics,Bluetooth Speaker,5,62.63,313.15
+ORD-00757,2026-11-25,North,Clothing,Jeans,2,61.50,123.00
+ORD-00758,2026-11-25,North,Clothing,Winter Jacket,2,138.75,277.50
+ORD-00759,2026-11-25,West,Clothing,T-Shirt,2,18.61,37.22
+ORD-00760,2026-11-25,East,Groceries,Olive Oil,1,10.67,10.67
+ORD-00761,2026-11-25,East,Home & Garden,Garden Hose,3,31.27,93.81
+ORD-00762,2026-11-25,North,Groceries,Dark Chocolate,1,4.11,4.11
+ORD-00763,2026-11-25,South,Clothing,Sneakers,1,91.74,91.74
+ORD-00764,2026-11-25,North,Groceries,Pasta Pack,2,2.32,4.64
+ORD-00765,2026-11-25,West,Clothing,T-Shirt,3,20.55,61.65
+ORD-00766,2026-11-25,North,Home & Garden,Table Lamp,1,47.31,47.31
+ORD-00767,2026-11-25,North,Home & Garden,Table Lamp,2,47.12,94.24
+ORD-00768,2026-11-25,North,Electronics,Laptop,1,850.77,850.77
+ORD-00769,2026-11-25,West,Sports,Running Shoes,4,107.54,430.16
+ORD-00770,2026-11-25,East,Electronics,Bluetooth Speaker,5,54.32,271.60
+ORD-00771,2026-11-25,North,Clothing,Winter Jacket,2,131.03,262.06
+ORD-00772,2026-11-25,West,Clothing,T-Shirt,1,19.97,19.97
+ORD-00773,2026-11-25,East,Home & Garden,Plant Pot Set,1,36.16,36.16
+ORD-00774,2026-11-26,North,Groceries,Organic Coffee,1,12.50,12.50
+ORD-00775,2026-11-26,North,Electronics,Bluetooth Speaker,1,55.60,55.60
+ORD-00776,2026-11-26,North,Sports,Yoga Mat,1,25.81,25.81
+ORD-00777,2026-11-26,East,Electronics,Laptop,2,895.23,1790.46
+ORD-00778,2026-11-26,North,Clothing,Jeans,2,53.61,107.22
+ORD-00779,2026-11-26,North,Home & Garden,Garden Hose,1,31.27,31.27
+ORD-00780,2026-11-26,North,Groceries,Dark Chocolate,2,3.98,7.96
+ORD-00781,2026-11-26,East,Sports,Running Shoes,1,119.84,119.84
+ORD-00782,2026-11-26,East,Home & Garden,Cordless Drill,3,111.16,333.48
+ORD-00783,2026-11-26,North,Groceries,Olive Oil,2,10.14,20.28
+ORD-00784,2026-11-26,North,Sports,Football,1,22.42,22.42
+ORD-00785,2026-11-26,South,Electronics,Wireless Headphones,3,121.32,363.96
+ORD-00786,2026-11-26,West,Clothing,Jeans,1,60.25,60.25
+ORD-00787,2026-11-26,West,Home & Garden,Garden Hose,2,26.64,53.28
+ORD-00788,2026-11-26,East,Home & Garden,Garden Hose,3,31.30,93.90
+ORD-00789,2026-11-26,South,Home & Garden,Plant Pot Set,2,36.55,73.10
+ORD-00790,2026-11-26,East,Groceries,Dark Chocolate,1,4.13,4.13
+ORD-00791,2026-11-26,East,Sports,Yoga Mat,1,24.63,24.63
+ORD-00792,2026-11-26,South,Groceries,Organic Coffee,4,11.96,47.84
+ORD-00793,2026-11-26,North,Electronics,Wireless Headphones,1,131.01,131.01
+ORD-00794,2026-11-26,South,Sports,Running Shoes,1,107.99,107.99
+ORD-00795,2026-11-26,North,Home & Garden,Plant Pot Set,1,36.41,36.41
+ORD-00796,2026-11-26,East,Clothing,Sneakers,1,93.54,93.54
+ORD-00797,2026-11-26,West,Home & Garden,Plant Pot Set,2,34.40,68.80
+ORD-00798,2026-11-26,East,Home & Garden,Cordless Drill,3,124.61,373.83
+ORD-00799,2026-11-26,North,Sports,Football,4,23.25,93.00
+ORD-00800,2026-11-26,East,Home & Garden,Plant Pot Set,2,36.05,72.10
+ORD-00801,2026-11-26,North,Electronics,Laptop,1,982.53,982.53
+ORD-00802,2026-11-26,North,Electronics,Laptop,1,824.95,824.95
+ORD-00803,2026-11-26,East,Home & Garden,Cordless Drill,1,129.25,129.25
+ORD-00804,2026-11-26,East,Clothing,T-Shirt,3,21.67,65.01
+ORD-00805,2026-11-26,South,Clothing,Jeans,4,63.14,252.56
+ORD-00806,2026-11-26,North,Electronics,Smartphone,2,817.41,1634.82
+ORD-00807,2026-11-26,South,Sports,Dumbbell Set,1,72.47,72.47
+ORD-00808,2026-11-26,East,Sports,Football,2,22.38,44.76
+ORD-00809,2026-11-26,South,Electronics,Wireless Headphones,2,130.28,260.56
+ORD-00810,2026-11-26,East,Home & Garden,Plant Pot Set,1,37.15,37.15
+ORD-00811,2026-11-26,South,Electronics,Laptop,1,912.47,912.47
+ORD-00812,2026-11-26,North,Electronics,Wireless Headphones,1,129.08,129.08
+ORD-00813,2026-11-26,South,Home & Garden,Plant Pot Set,3,36.56,109.68
+ORD-00814,2026-11-26,East,Sports,Football,3,22.28,66.84
+ORD-00815,2026-11-26,West,Groceries,Dark Chocolate,4,4.04,16.16
+ORD-00816,2026-11-26,West,Home & Garden,Plant Pot Set,2,31.06,62.12
+ORD-00817,2026-11-26,North,Sports,Dumbbell Set,1,83.74,83.74
+ORD-00818,2026-11-26,East,Home & Garden,Plant Pot Set,1,32.29,32.29
+ORD-00819,2026-11-26,North,Groceries,Organic Coffee,1,12.64,12.64
+ORD-00820,2026-11-26,West,Electronics,Bluetooth Speaker,3,55.26,165.78
+ORD-00821,2026-11-26,North,Electronics,Smartphone,1,756.63,756.63
+ORD-00822,2026-11-27,East,Clothing,Jeans,1,62.97,62.97
+ORD-00823,2026-11-27,East,Electronics,Wireless Headphones,2,133.54,267.08
+ORD-00824,2026-11-27,North,Sports,Yoga Mat,1,26.74,26.74
+ORD-00825,2026-11-27,West,Groceries,Pasta Pack,5,2.50,12.50
+ORD-00826,2026-11-27,South,Clothing,Jeans,1,61.95,61.95
+ORD-00827,2026-11-27,East,Clothing,T-Shirt,1,19.91,19.91
+ORD-00828,2026-11-27,East,Electronics,Wireless Headphones,2,134.11,268.22
+ORD-00829,2026-11-27,North,Electronics,Smartphone,1,779.73,779.73
+ORD-00830,2026-11-27,South,Groceries,Olive Oil,1,10.00,10.00
+ORD-00831,2026-11-27,South,Home & Garden,Plant Pot Set,1,31.85,31.85
+ORD-00832,2026-11-27,North,Sports,Running Shoes,1,117.80,117.80
+ORD-00833,2026-11-27,West,Electronics,Smartphone,2,849.21,1698.42
+ORD-00834,2026-11-27,East,Home & Garden,Cordless Drill,3,111.77,335.31
+ORD-00835,2026-11-27,West,Home & Garden,Garden Hose,2,27.12,54.24
+ORD-00836,2026-11-27,South,Groceries,Pasta Pack,1,2.64,2.64
+ORD-00837,2026-11-27,North,Home & Garden,Cordless Drill,1,109.46,109.46
+ORD-00838,2026-11-27,North,Clothing,T-Shirt,1,19.70,19.70
+ORD-00839,2026-11-27,North,Home & Garden,Plant Pot Set,1,32.94,32.94
+ORD-00840,2026-11-27,South,Sports,Dumbbell Set,2,80.21,160.42
+ORD-00841,2026-11-27,South,Groceries,Pasta Pack,2,2.43,4.86
+ORD-00842,2026-11-27,East,Sports,Yoga Mat,1,24.41,24.41
+ORD-00843,2026-11-27,South,Electronics,Smartphone,4,821.46,3285.84
+ORD-00844,2026-11-27,North,Home & Garden,Cordless Drill,1,127.30,127.30
+ORD-00845,2026-11-27,East,Clothing,Winter Jacket,2,132.95,265.90
+ORD-00846,2026-11-27,East,Clothing,Sneakers,4,94.00,376.00
+ORD-00847,2026-11-27,North,Home & Garden,Cordless Drill,1,116.95,116.95
+ORD-00848,2026-11-27,North,Sports,Running Shoes,2,119.69,239.38
+ORD-00849,2026-11-27,South,Electronics,Wireless Headphones,4,118.57,474.28
+ORD-00850,2026-11-27,North,Electronics,Laptop,5,903.31,4516.55
+ORD-00851,2026-11-27,North,Home & Garden,Garden Hose,4,29.90,119.60
+ORD-00852,2026-11-27,South,Clothing,Winter Jacket,1,127.53,127.53
+ORD-00853,2026-11-27,North,Electronics,Wireless Headphones,3,133.22,399.66
+ORD-00854,2026-11-27,West,Home & Garden,Plant Pot Set,1,34.33,34.33
+ORD-00855,2026-11-27,South,Home & Garden,Cordless Drill,2,122.12,244.24
+ORD-00856,2026-11-27,North,Home & Garden,Plant Pot Set,2,36.78,73.56
+ORD-00857,2026-11-27,North,Electronics,Bluetooth Speaker,1,57.42,57.42
+ORD-00858,2026-11-27,North,Electronics,Smartphone,2,774.05,1548.10
+ORD-00859,2026-11-27,East,Groceries,Dark Chocolate,3,3.74,11.22
+ORD-00860,2026-11-27,West,Home & Garden,Garden Hose,1,29.28,29.28
+ORD-00861,2026-11-27,South,Clothing,Jeans,3,55.03,165.09
+ORD-00862,2026-11-27,South,Clothing,Winter Jacket,2,118.14,236.28
+ORD-00863,2026-11-27,West,Groceries,Pasta Pack,3,2.39,7.17
+ORD-00864,2026-11-27,East,Clothing,T-Shirt,1,18.64,18.64
+ORD-00865,2026-11-27,North,Home & Garden,Plant Pot Set,2,35.36,70.72
+ORD-00866,2026-11-27,North,Electronics,Wireless Headphones,1,120.90,120.90
+ORD-00867,2026-11-27,South,Sports,Yoga Mat,1,23.66,23.66
+ORD-00868,2026-11-27,North,Clothing,Winter Jacket,2,136.37,272.74
+ORD-00869,2026-11-27,West,Sports,Yoga Mat,3,24.15,72.45
+ORD-00870,2026-11-27,North,Electronics,Laptop,2,821.93,1643.86
+ORD-00871,2026-11-27,East,Groceries,Dark Chocolate,1,4.16,4.16
+ORD-00872,2026-11-27,North,Clothing,Sneakers,5,84.50,422.50
+ORD-00873,2026-11-27,South,Sports,Yoga Mat,5,25.11,125.55
+ORD-00874,2026-11-28,East,Sports,Running Shoes,1,119.60,119.60
+ORD-00875,2026-11-28,North,Sports,Yoga Mat,2,23.77,47.54
+ORD-00876,2026-11-28,South,Groceries,Olive Oil,1,10.84,10.84
+ORD-00877,2026-11-28,North,Electronics,Bluetooth Speaker,1,60.00,60.00
+ORD-00878,2026-11-28,East,Groceries,Dark Chocolate,1,4.05,4.05
+ORD-00879,2026-11-28,West,Clothing,Sneakers,2,81.73,163.46
+ORD-00880,2026-11-28,East,Groceries,Organic Coffee,2,11.40,22.80
+ORD-00881,2026-11-28,South,Groceries,Olive Oil,1,9.88,9.88
+ORD-00882,2026-11-28,North,Sports,Running Shoes,1,116.72,116.72
+ORD-00883,2026-11-28,North,Sports,Running Shoes,1,114.94,114.94
+ORD-00884,2026-11-28,South,Sports,Running Shoes,2,110.94,221.88
+ORD-00885,2026-11-28,West,Home & Garden,Plant Pot Set,1,35.58,35.58
+ORD-00886,2026-11-28,North,Groceries,Olive Oil,1,9.05,9.05
+ORD-00887,2026-11-28,South,Clothing,Winter Jacket,3,127.82,383.46
+ORD-00888,2026-11-28,East,Sports,Yoga Mat,1,25.60,25.60
+ORD-00889,2026-11-28,South,Clothing,T-Shirt,2,20.53,41.06
+ORD-00890,2026-11-28,North,Home & Garden,Cordless Drill,1,125.32,125.32
+ORD-00891,2026-11-28,North,Clothing,Winter Jacket,2,118.95,237.90
+ORD-00892,2026-11-28,North,Groceries,Olive Oil,1,9.26,9.26
+ORD-00893,2026-11-28,East,Electronics,Wireless Headphones,3,130.83,392.49
+ORD-00894,2026-11-28,East,Home & Garden,Plant Pot Set,1,30.93,30.93
+ORD-00895,2026-11-28,West,Electronics,Smartphone,4,823.89,3295.56
+ORD-00896,2026-11-28,West,Home & Garden,Garden Hose,3,28.19,84.57
+ORD-00897,2026-11-28,North,Groceries,Organic Coffee,1,13.31,13.31
+ORD-00898,2026-11-28,South,Electronics,Bluetooth Speaker,1,54.02,54.02
+ORD-00899,2026-11-28,South,Electronics,Smartphone,1,804.06,804.06
+ORD-00900,2026-11-28,East,Clothing,Jeans,2,59.69,119.38
+ORD-00901,2026-11-28,South,Sports,Running Shoes,2,113.84,227.68
+ORD-00902,2026-11-28,East,Electronics,Smartphone,2,806.98,1613.96
+ORD-00903,2026-11-28,South,Home & Garden,Cordless Drill,4,129.32,517.28
+ORD-00904,2026-11-28,West,Groceries,Pasta Pack,2,2.46,4.92
+ORD-00905,2026-11-28,East,Clothing,Jeans,1,59.75,59.75
+ORD-00906,2026-11-28,West,Groceries,Pasta Pack,2,2.43,4.86
+ORD-00907,2026-11-28,South,Electronics,Wireless Headphones,2,141.46,282.92
+ORD-00908,2026-11-28,North,Groceries,Pasta Pack,5,2.25,11.25
+ORD-00909,2026-11-28,South,Clothing,Winter Jacket,2,139.81,279.62
+ORD-00910,2026-11-28,North,Home & Garden,Garden Hose,1,26.32,26.32
+ORD-00911,2026-11-28,North,Clothing,Jeans,3,55.85,167.55
+ORD-00912,2026-11-28,East,Clothing,Jeans,2,61.76,123.52
+ORD-00913,2026-11-28,East,Electronics,Wireless Headphones,1,131.46,131.46
+ORD-00914,2026-11-28,North,Home & Garden,Garden Hose,4,30.62,122.48
+ORD-00915,2026-11-28,West,Groceries,Dark Chocolate,3,3.83,11.49
+ORD-00916,2026-11-28,North,Clothing,T-Shirt,2,20.43,40.86
+ORD-00917,2026-11-28,South,Home & Garden,Plant Pot Set,1,34.27,34.27
+ORD-00918,2026-11-28,West,Clothing,T-Shirt,5,20.59,102.95
+ORD-00919,2026-11-28,South,Sports,Yoga Mat,1,23.61,23.61
+ORD-00920,2026-11-28,South,Electronics,Wireless Headphones,3,128.38,385.14
+ORD-00921,2026-11-28,North,Clothing,Sneakers,3,89.03,267.09
+ORD-00922,2026-11-28,North,Electronics,Smartphone,2,797.06,1594.12
+ORD-00923,2026-11-28,South,Home & Garden,Table Lamp,1,42.68,42.68
+ORD-00924,2026-11-28,North,Sports,Yoga Mat,1,23.06,23.06
+ORD-00925,2026-11-28,North,Electronics,Bluetooth Speaker,1,60.11,60.11
+ORD-00926,2026-11-28,West,Groceries,Dark Chocolate,1,4.00,4.00
+ORD-00927,2026-11-29,North,Clothing,Winter Jacket,2,120.12,240.24
+ORD-00928,2026-11-29,West,Sports,Dumbbell Set,4,86.09,344.36
+ORD-00929,2026-11-29,North,Groceries,Organic Coffee,3,12.11,36.33
+ORD-00930,2026-11-29,North,Home & Garden,Plant Pot Set,2,32.02,64.04
+ORD-00931,2026-11-29,West,Home & Garden,Plant Pot Set,2,34.33,68.66
+ORD-00932,2026-11-29,South,Sports,Yoga Mat,4,24.38,97.52
+ORD-00933,2026-11-29,East,Clothing,T-Shirt,3,19.04,57.12
+ORD-00934,2026-11-29,East,Electronics,Wireless Headphones,2,117.82,235.64
+ORD-00935,2026-11-29,West,Groceries,Pasta Pack,1,2.68,2.68
+ORD-00936,2026-11-29,East,Sports,Dumbbell Set,2,86.58,173.16
+ORD-00937,2026-11-29,North,Groceries,Dark Chocolate,2,4.19,8.38
+ORD-00938,2026-11-29,North,Home & Garden,Cordless Drill,2,120.44,240.88
+ORD-00939,2026-11-29,North,Groceries,Pasta Pack,1,2.42,2.42
+ORD-00940,2026-11-29,West,Clothing,Winter Jacket,1,125.27,125.27
+ORD-00941,2026-11-29,West,Groceries,Pasta Pack,2,2.66,5.32
+ORD-00942,2026-11-29,North,Groceries,Organic Coffee,4,13.61,54.44
+ORD-00943,2026-11-29,South,Clothing,Sneakers,1,91.79,91.79
+ORD-00944,2026-11-29,South,Groceries,Olive Oil,2,9.74,19.48
+ORD-00945,2026-11-29,East,Clothing,Winter Jacket,1,127.69,127.69
+ORD-00946,2026-11-29,East,Home & Garden,Table Lamp,1,48.26,48.26
+ORD-00947,2026-11-29,East,Home & Garden,Table Lamp,4,44.37,177.48
+ORD-00948,2026-11-29,West,Sports,Dumbbell Set,2,76.12,152.24
+ORD-00949,2026-11-29,North,Electronics,Bluetooth Speaker,1,63.01,63.01
+ORD-00950,2026-11-29,East,Clothing,Sneakers,1,97.21,97.21
+ORD-00951,2026-11-29,North,Groceries,Pasta Pack,1,2.33,2.33
+ORD-00952,2026-11-29,East,Electronics,Bluetooth Speaker,2,60.25,120.50
+ORD-00953,2026-11-29,South,Clothing,T-Shirt,2,19.34,38.68
+ORD-00954,2026-11-29,West,Home & Garden,Cordless Drill,1,124.05,124.05
+ORD-00955,2026-11-29,South,Home & Garden,Table Lamp,1,41.97,41.97
+ORD-00956,2026-11-29,East,Groceries,Pasta Pack,1,2.73,2.73
+ORD-00957,2026-11-29,West,Electronics,Smartphone,4,729.67,2918.68
+ORD-00958,2026-11-29,West,Groceries,Dark Chocolate,3,4.05,12.15
+ORD-00959,2026-11-29,East,Clothing,T-Shirt,3,20.33,60.99
+ORD-00960,2026-11-29,West,Clothing,T-Shirt,2,19.98,39.96
+ORD-00961,2026-11-29,East,Electronics,Smartphone,1,801.99,801.99
+ORD-00962,2026-11-29,West,Home & Garden,Garden Hose,1,27.20,27.20
+ORD-00963,2026-11-29,East,Sports,Running Shoes,1,109.15,109.15
+ORD-00964,2026-11-29,North,Electronics,Smartphone,2,793.18,1586.36
+ORD-00965,2026-11-29,East,Home & Garden,Table Lamp,4,47.51,190.04
+ORD-00966,2026-11-29,South,Electronics,Laptop,1,867.26,867.26
+ORD-00967,2026-11-29,North,Groceries,Olive Oil,1,10.66,10.66
+ORD-00968,2026-11-29,North,Sports,Dumbbell Set,1,82.45,82.45
+ORD-00969,2026-11-29,East,Clothing,Winter Jacket,2,118.30,236.60
+ORD-00970,2026-11-29,East,Groceries,Olive Oil,1,9.66,9.66
+ORD-00971,2026-11-29,East,Groceries,Olive Oil,1,9.23,9.23
+ORD-00972,2026-11-29,South,Electronics,Bluetooth Speaker,3,56.75,170.25
+ORD-00973,2026-11-29,North,Home & Garden,Garden Hose,5,31.31,156.55
+ORD-00974,2026-11-29,South,Sports,Yoga Mat,3,24.79,74.37
+ORD-00975,2026-11-29,South,Electronics,Laptop,2,851.87,1703.74
+ORD-00976,2026-11-29,West,Clothing,T-Shirt,1,20.30,20.30
+ORD-00977,2026-11-29,East,Clothing,Jeans,1,53.68,53.68
+ORD-00978,2026-11-29,North,Electronics,Wireless Headphones,3,133.31,399.93
+ORD-00979,2026-11-29,North,Groceries,Organic Coffee,5,11.52,57.60
+ORD-00980,2026-11-29,North,Clothing,Jeans,3,64.50,193.50
+ORD-00981,2026-11-29,West,Electronics,Bluetooth Speaker,4,56.91,227.64
+ORD-00982,2026-11-29,East,Sports,Yoga Mat,1,23.96,23.96
+ORD-00983,2026-11-29,East,Clothing,Sneakers,2,89.44,178.88
+ORD-00984,2026-11-29,West,Electronics,Wireless Headphones,2,128.58,257.16
+ORD-00985,2026-11-29,North,Groceries,Pasta Pack,3,2.46,7.38
+ORD-00986,2026-11-29,South,Home & Garden,Plant Pot Set,2,36.90,73.80
+ORD-00987,2026-11-29,East,Sports,Football,1,21.97,21.97
+ORD-00988,2026-11-29,East,Sports,Dumbbell Set,1,71.12,71.12
+ORD-00989,2026-11-29,South,Electronics,Smartphone,5,846.87,4234.35
+ORD-00990,2026-11-29,North,Clothing,Jeans,1,53.23,53.23
+ORD-00991,2026-11-29,East,Groceries,Pasta Pack,2,2.40,4.80
+ORD-00992,2026-11-29,East,Electronics,Bluetooth Speaker,2,57.13,114.26
+ORD-00993,2026-11-29,West,Electronics,Smartphone,3,750.10,2250.30
+ORD-00994,2026-11-29,South,Home & Garden,Cordless Drill,2,126.07,252.14
+ORD-00995,2026-11-30,West,Home & Garden,Plant Pot Set,3,33.74,101.22
+ORD-00996,2026-11-30,South,Electronics,Bluetooth Speaker,2,59.77,119.54
+ORD-00997,2026-11-30,North,Electronics,Bluetooth Speaker,4,62.53,250.12
+ORD-00998,2026-11-30,North,Groceries,Pasta Pack,1,2.67,2.67
+ORD-00999,2026-11-30,East,Home & Garden,Table Lamp,1,45.64,45.64
+ORD-01000,2026-11-30,North,Groceries,Pasta Pack,1,2.60,2.60
+ORD-01001,2026-11-30,West,Clothing,Sneakers,1,95.71,95.71
+ORD-01002,2026-11-30,North,Clothing,Winter Jacket,1,120.62,120.62
+ORD-01003,2026-11-30,South,Electronics,Wireless Headphones,1,127.55,127.55
+ORD-01004,2026-11-30,West,Home & Garden,Table Lamp,2,43.56,87.12
+ORD-01005,2026-11-30,West,Clothing,Winter Jacket,4,119.80,479.20
+ORD-01006,2026-11-30,South,Groceries,Olive Oil,1,9.32,9.32
+ORD-01007,2026-11-30,East,Groceries,Organic Coffee,4,11.26,45.04
+ORD-01008,2026-11-30,North,Home & Garden,Garden Hose,4,28.03,112.12
+ORD-01009,2026-11-30,East,Sports,Running Shoes,3,99.49,298.47
+ORD-01010,2026-11-30,North,Electronics,Smartphone,1,749.87,749.87
+ORD-01011,2026-11-30,North,Clothing,T-Shirt,1,19.00,19.00
+ORD-01012,2026-11-30,North,Groceries,Organic Coffee,1,11.77,11.77
+ORD-01013,2026-11-30,North,Electronics,Bluetooth Speaker,1,59.87,59.87
+ORD-01014,2026-11-30,West,Groceries,Dark Chocolate,1,3.55,3.55
+ORD-01015,2026-11-30,North,Electronics,Laptop,1,818.77,818.77
+ORD-01016,2026-11-30,West,Home & Garden,Cordless Drill,1,121.77,121.77
+ORD-01017,2026-11-30,South,Sports,Yoga Mat,3,27.37,82.11
+ORD-01018,2026-11-30,East,Electronics,Laptop,1,826.59,826.59
+ORD-01019,2026-11-30,West,Sports,Football,1,20.82,20.82
+ORD-01020,2026-11-30,East,Home & Garden,Plant Pot Set,2,33.27,66.54
+ORD-01021,2026-11-30,South,Groceries,Pasta Pack,1,2.48,2.48
+ORD-01022,2026-11-30,North,Clothing,Sneakers,1,95.15,95.15
+ORD-01023,2026-11-30,North,Home & Garden,Garden Hose,2,28.45,56.90
+ORD-01024,2026-11-30,South,Home & Garden,Garden Hose,2,30.70,61.40
+ORD-01025,2026-11-30,South,Clothing,Jeans,5,59.57,297.85
+ORD-01026,2026-11-30,East,Clothing,Sneakers,1,94.06,94.06
+ORD-01027,2026-11-30,East,Home & Garden,Table Lamp,2,42.06,84.12
+ORD-01028,2026-11-30,North,Sports,Football,2,20.30,40.60
+ORD-01029,2026-11-30,North,Electronics,Laptop,5,840.78,4203.90
+ORD-01030,2026-11-30,North,Electronics,Laptop,2,867.97,1735.94
+ORD-01031,2026-11-30,East,Electronics,Smartphone,4,860.88,3443.52
+ORD-01032,2026-11-30,North,Electronics,Smartphone,2,824.71,1649.42
+ORD-01033,2026-11-30,North,Home & Garden,Cordless Drill,2,111.76,223.52
+ORD-01034,2026-11-30,East,Home & Garden,Plant Pot Set,4,36.85,147.40
+ORD-01035,2026-11-30,South,Groceries,Organic Coffee,2,12.71,25.42
+ORD-01036,2026-11-30,West,Groceries,Pasta Pack,4,2.28,9.12
+ORD-01037,2026-11-30,North,Electronics,Bluetooth Speaker,1,54.39,54.39
+ORD-01038,2026-11-30,South,Clothing,Sneakers,2,91.23,182.46
+ORD-01039,2026-11-30,North,Clothing,Jeans,2,60.92,121.84
+ORD-01040,2026-11-30,West,Clothing,Winter Jacket,1,137.77,137.77
+ORD-01041,2026-11-30,North,Sports,Dumbbell Set,2,71.28,142.56
+ORD-01042,2026-11-30,North,Groceries,Dark Chocolate,1,4.27,4.27
+ORD-01043,2026-11-30,West,Groceries,Dark Chocolate,2,4.21,8.42
+ORD-01044,2026-11-30,South,Home & Garden,Cordless Drill,2,119.22,238.44
+ORD-01045,2026-11-30,South,Clothing,Jeans,1,58.11,58.11
+ORD-01046,2026-12-01,North,Sports,Running Shoes,2,108.04,216.08
+ORD-01047,2026-12-01,South,Groceries,Dark Chocolate,1,4.06,4.06
+ORD-01048,2026-12-01,West,Sports,Dumbbell Set,2,82.64,165.28
+ORD-01049,2026-12-01,West,Sports,Running Shoes,1,109.23,109.23
+ORD-01050,2026-12-01,East,Electronics,Laptop,2,922.49,1844.98
+ORD-01051,2026-12-01,South,Sports,Running Shoes,4,112.49,449.96
+ORD-01052,2026-12-01,East,Electronics,Laptop,2,901.28,1802.56
+ORD-01053,2026-12-01,West,Clothing,Winter Jacket,1,123.56,123.56
+ORD-01054,2026-12-01,North,Sports,Running Shoes,2,100.35,200.70
+ORD-01055,2026-12-01,North,Electronics,Bluetooth Speaker,2,62.64,125.28
+ORD-01056,2026-12-01,North,Electronics,Wireless Headphones,1,138.07,138.07
+ORD-01057,2026-12-01,North,Clothing,Winter Jacket,1,116.47,116.47
+ORD-01058,2026-12-01,North,Home & Garden,Table Lamp,1,46.43,46.43
+ORD-01059,2026-12-01,West,Groceries,Olive Oil,3,9.87,29.61
+ORD-01060,2026-12-01,West,Clothing,T-Shirt,2,21.76,43.52
+ORD-01061,2026-12-01,South,Groceries,Dark Chocolate,1,4.11,4.11
+ORD-01062,2026-12-01,North,Home & Garden,Table Lamp,3,45.70,137.10
+ORD-01063,2026-12-01,South,Clothing,T-Shirt,2,18.12,36.24
+ORD-01064,2026-12-01,South,Home & Garden,Table Lamp,2,43.92,87.84
+ORD-01065,2026-12-01,South,Electronics,Laptop,4,811.23,3244.92
+ORD-01066,2026-12-01,North,Sports,Yoga Mat,2,22.99,45.98
+ORD-01067,2026-12-01,North,Groceries,Pasta Pack,1,2.42,2.42
+ORD-01068,2026-12-01,North,Sports,Football,2,21.83,43.66
+ORD-01069,2026-12-01,West,Sports,Dumbbell Set,2,79.32,158.64
+ORD-01070,2026-12-01,North,Clothing,T-Shirt,3,20.59,61.77
+ORD-01071,2026-12-01,East,Electronics,Wireless Headphones,1,133.79,133.79
+ORD-01072,2026-12-01,West,Clothing,T-Shirt,1,18.00,18.00
+ORD-01073,2026-12-01,East,Sports,Dumbbell Set,2,86.12,172.24
+ORD-01074,2026-12-01,East,Electronics,Smartphone,3,779.18,2337.54
+ORD-01075,2026-12-01,North,Groceries,Olive Oil,2,10.68,21.36
+ORD-01076,2026-12-01,North,Home & Garden,Garden Hose,4,29.80,119.20
+ORD-01077,2026-12-01,North,Clothing,Winter Jacket,3,122.74,368.22
+ORD-01078,2026-12-01,West,Electronics,Laptop,1,868.91,868.91
+ORD-01079,2026-12-01,North,Clothing,Sneakers,5,81.34,406.70
+ORD-01080,2026-12-01,South,Clothing,Sneakers,2,82.03,164.06
+ORD-01081,2026-12-01,North,Home & Garden,Garden Hose,2,31.39,62.78
+ORD-01082,2026-12-01,South,Electronics,Bluetooth Speaker,1,62.27,62.27
+ORD-01083,2026-12-01,North,Sports,Yoga Mat,2,27.16,54.32
+ORD-01084,2026-12-01,West,Sports,Football,2,22.33,44.66
+ORD-01085,2026-12-01,West,Home & Garden,Cordless Drill,2,116.71,233.42
+ORD-01086,2026-12-01,West,Electronics,Smartphone,5,719.63,3598.15
+ORD-01087,2026-12-01,North,Home & Garden,Plant Pot Set,1,32.87,32.87
+ORD-01088,2026-12-01,North,Groceries,Organic Coffee,3,12.16,36.48
+ORD-01089,2026-12-01,North,Groceries,Pasta Pack,1,2.57,2.57
+ORD-01090,2026-12-01,North,Clothing,Jeans,1,56.63,56.63
+ORD-01091,2026-12-01,East,Sports,Football,2,20.17,40.34
+ORD-01092,2026-12-01,North,Electronics,Smartphone,5,723.15,3615.75
+ORD-01093,2026-12-02,West,Clothing,Winter Jacket,5,128.99,644.95
+ORD-01094,2026-12-02,East,Groceries,Organic Coffee,1,11.34,11.34
+ORD-01095,2026-12-02,South,Electronics,Wireless Headphones,2,121.56,243.12
+ORD-01096,2026-12-02,North,Groceries,Olive Oil,1,10.38,10.38
+ORD-01097,2026-12-02,West,Sports,Football,2,22.68,45.36
+ORD-01098,2026-12-02,West,Electronics,Smartphone,2,721.40,1442.80
+ORD-01099,2026-12-02,East,Groceries,Organic Coffee,1,12.39,12.39
+ORD-01100,2026-12-02,East,Groceries,Organic Coffee,2,11.54,23.08
+ORD-01101,2026-12-02,West,Electronics,Smartphone,3,787.21,2361.63
+ORD-01102,2026-12-02,South,Sports,Running Shoes,2,101.66,203.32
+ORD-01103,2026-12-02,North,Clothing,Jeans,2,62.12,124.24
+ORD-01104,2026-12-02,North,Electronics,Smartphone,1,840.16,840.16
+ORD-01105,2026-12-02,North,Electronics,Smartphone,1,867.02,867.02
+ORD-01106,2026-12-02,South,Groceries,Dark Chocolate,1,4.12,4.12
+ORD-01107,2026-12-02,East,Electronics,Smartphone,2,867.10,1734.20
+ORD-01108,2026-12-02,East,Clothing,Sneakers,1,92.42,92.42
+ORD-01109,2026-12-02,East,Home & Garden,Cordless Drill,1,112.79,112.79
+ORD-01110,2026-12-02,West,Home & Garden,Cordless Drill,1,121.67,121.67
+ORD-01111,2026-12-02,North,Clothing,Sneakers,1,80.18,80.18
+ORD-01112,2026-12-02,West,Home & Garden,Garden Hose,3,29.69,89.07
+ORD-01113,2026-12-02,North,Home & Garden,Cordless Drill,2,125.43,250.86
+ORD-01114,2026-12-02,South,Electronics,Smartphone,5,828.60,4143.00
+ORD-01115,2026-12-02,North,Electronics,Wireless Headphones,1,117.49,117.49
+ORD-01116,2026-12-02,West,Clothing,Sneakers,3,80.87,242.61
+ORD-01117,2026-12-02,West,Electronics,Wireless Headphones,1,128.61,128.61
+ORD-01118,2026-12-02,West,Sports,Running Shoes,3,108.22,324.66
+ORD-01119,2026-12-02,East,Clothing,T-Shirt,1,19.21,19.21
+ORD-01120,2026-12-02,East,Groceries,Dark Chocolate,1,4.21,4.21
+ORD-01121,2026-12-02,South,Electronics,Laptop,4,835.16,3340.64
+ORD-01122,2026-12-02,North,Clothing,Jeans,1,58.50,58.50
+ORD-01123,2026-12-02,North,Clothing,Winter Jacket,2,119.38,238.76
+ORD-01124,2026-12-02,North,Electronics,Laptop,1,891.55,891.55
+ORD-01125,2026-12-02,East,Groceries,Olive Oil,2,10.47,20.94
+ORD-01126,2026-12-02,South,Electronics,Smartphone,3,732.92,2198.76
+ORD-01127,2026-12-02,East,Groceries,Dark Chocolate,1,4.16,4.16
+ORD-01128,2026-12-02,North,Sports,Dumbbell Set,1,75.02,75.02
+ORD-01129,2026-12-02,South,Groceries,Olive Oil,4,10.72,42.88
+ORD-01130,2026-12-02,South,Electronics,Laptop,2,940.98,1881.96
+ORD-01131,2026-12-02,South,Clothing,T-Shirt,1,19.71,19.71
+ORD-01132,2026-12-02,North,Electronics,Laptop,1,979.90,979.90
+ORD-01133,2026-12-02,North,Sports,Yoga Mat,2,22.58,45.16
+ORD-01134,2026-12-02,North,Clothing,T-Shirt,2,21.80,43.60
+ORD-01135,2026-12-02,South,Sports,Dumbbell Set,1,83.58,83.58
+ORD-01136,2026-12-02,South,Home & Garden,Garden Hose,2,28.33,56.66
+ORD-01137,2026-12-03,South,Clothing,Winter Jacket,2,134.11,268.22
+ORD-01138,2026-12-03,West,Electronics,Wireless Headphones,1,132.11,132.11
+ORD-01139,2026-12-03,North,Home & Garden,Plant Pot Set,1,36.64,36.64
+ORD-01140,2026-12-03,East,Home & Garden,Plant Pot Set,2,33.09,66.18
+ORD-01141,2026-12-03,South,Home & Garden,Table Lamp,1,41.75,41.75
+ORD-01142,2026-12-03,North,Sports,Dumbbell Set,3,83.00,249.00
+ORD-01143,2026-12-03,North,Groceries,Dark Chocolate,1,3.73,3.73
+ORD-01144,2026-12-03,West,Home & Garden,Garden Hose,2,28.83,57.66
+ORD-01145,2026-12-03,West,Groceries,Dark Chocolate,3,3.99,11.97
+ORD-01146,2026-12-03,North,Groceries,Organic Coffee,4,11.72,46.88
+ORD-01147,2026-12-03,North,Clothing,Jeans,5,56.50,282.50
+ORD-01148,2026-12-03,South,Clothing,Jeans,4,58.96,235.84
+ORD-01149,2026-12-03,West,Home & Garden,Plant Pot Set,2,33.43,66.86
+ORD-01150,2026-12-03,North,Home & Garden,Cordless Drill,2,117.66,235.32
+ORD-01151,2026-12-03,North,Electronics,Smartphone,2,852.52,1705.04
+ORD-01152,2026-12-03,South,Home & Garden,Plant Pot Set,2,33.91,67.82
+ORD-01153,2026-12-03,East,Home & Garden,Cordless Drill,1,114.34,114.34
+ORD-01154,2026-12-03,North,Electronics,Bluetooth Speaker,1,55.78,55.78
+ORD-01155,2026-12-03,North,Groceries,Olive Oil,2,9.61,19.22
+ORD-01156,2026-12-03,East,Groceries,Pasta Pack,1,2.34,2.34
+ORD-01157,2026-12-03,West,Groceries,Olive Oil,1,9.23,9.23
+ORD-01158,2026-12-03,South,Home & Garden,Cordless Drill,1,113.30,113.30
+ORD-01159,2026-12-03,South,Electronics,Bluetooth Speaker,1,64.64,64.64
+ORD-01160,2026-12-03,West,Groceries,Pasta Pack,1,2.31,2.31
+ORD-01161,2026-12-03,West,Sports,Football,1,23.88,23.88
+ORD-01162,2026-12-03,West,Home & Garden,Plant Pot Set,1,35.00,35.00
+ORD-01163,2026-12-03,West,Groceries,Olive Oil,2,10.49,20.98
+ORD-01164,2026-12-03,North,Clothing,T-Shirt,4,20.82,83.28
+ORD-01165,2026-12-03,North,Home & Garden,Plant Pot Set,2,30.77,61.54
+ORD-01166,2026-12-03,East,Clothing,Winter Jacket,2,117.52,235.04
+ORD-01167,2026-12-03,West,Clothing,Winter Jacket,1,121.15,121.15
+ORD-01168,2026-12-03,South,Sports,Yoga Mat,1,27.38,27.38
+ORD-01169,2026-12-03,North,Home & Garden,Garden Hose,1,31.37,31.37
+ORD-01170,2026-12-03,North,Groceries,Pasta Pack,1,2.44,2.44
+ORD-01171,2026-12-03,East,Clothing,Sneakers,1,95.66,95.66
+ORD-01172,2026-12-03,West,Clothing,Sneakers,1,94.41,94.41
+ORD-01173,2026-12-03,West,Groceries,Dark Chocolate,1,4.08,4.08
+ORD-01174,2026-12-03,West,Home & Garden,Table Lamp,2,42.37,84.74
+ORD-01175,2026-12-03,North,Groceries,Organic Coffee,2,13.58,27.16
+ORD-01176,2026-12-03,East,Electronics,Bluetooth Speaker,2,57.99,115.98
+ORD-01177,2026-12-03,North,Sports,Dumbbell Set,3,74.25,222.75
+ORD-01178,2026-12-03,South,Home & Garden,Plant Pot Set,1,36.28,36.28
+ORD-01179,2026-12-03,North,Home & Garden,Garden Hose,1,30.69,30.69
+ORD-01180,2026-12-03,North,Sports,Football,2,20.35,40.70
+ORD-01181,2026-12-03,South,Electronics,Smartphone,3,723.65,2170.95
+ORD-01182,2026-12-03,West,Groceries,Pasta Pack,2,2.54,5.08
+ORD-01183,2026-12-03,North,Home & Garden,Cordless Drill,3,130.29,390.87
+ORD-01184,2026-12-03,North,Sports,Yoga Mat,1,26.73,26.73
+ORD-01185,2026-12-03,North,Clothing,Jeans,1,57.32,57.32
+ORD-01186,2026-12-03,East,Home & Garden,Plant Pot Set,1,30.93,30.93
+ORD-01187,2026-12-03,North,Electronics,Smartphone,1,841.58,841.58
+ORD-01188,2026-12-03,East,Sports,Running Shoes,3,118.19,354.57
+ORD-01189,2026-12-03,West,Clothing,Winter Jacket,2,118.57,237.14
+ORD-01190,2026-12-03,North,Electronics,Bluetooth Speaker,2,57.50,115.00
+ORD-01191,2026-12-03,West,Groceries,Organic Coffee,2,11.79,23.58
+ORD-01192,2026-12-03,North,Groceries,Organic Coffee,4,12.29,49.16
+ORD-01193,2026-12-04,North,Electronics,Wireless Headphones,1,128.47,128.47
+ORD-01194,2026-12-04,East,Groceries,Pasta Pack,1,2.34,2.34
+ORD-01195,2026-12-04,North,Electronics,Smartphone,1,856.02,856.02
+ORD-01196,2026-12-04,East,Electronics,Smartphone,1,875.88,875.88
+ORD-01197,2026-12-04,North,Electronics,Wireless Headphones,3,136.09,408.27
+ORD-01198,2026-12-04,North,Electronics,Wireless Headphones,4,128.20,512.80
+ORD-01199,2026-12-04,West,Clothing,T-Shirt,3,20.91,62.73
+ORD-01200,2026-12-04,North,Electronics,Smartphone,1,748.63,748.63
+ORD-01201,2026-12-04,North,Groceries,Pasta Pack,1,2.72,2.72
+ORD-01202,2026-12-04,West,Home & Garden,Table Lamp,1,45.04,45.04
+ORD-01203,2026-12-04,North,Sports,Dumbbell Set,5,82.41,412.05
+ORD-01204,2026-12-04,North,Sports,Yoga Mat,1,27.37,27.37
+ORD-01205,2026-12-04,South,Home & Garden,Cordless Drill,2,115.82,231.64
+ORD-01206,2026-12-04,South,Groceries,Olive Oil,5,10.56,52.80
+ORD-01207,2026-12-04,North,Home & Garden,Cordless Drill,5,109.79,548.95
+ORD-01208,2026-12-04,North,Electronics,Smartphone,1,798.33,798.33
+ORD-01209,2026-12-04,North,Sports,Yoga Mat,1,24.14,24.14
+ORD-01210,2026-12-04,North,Home & Garden,Plant Pot Set,3,35.27,105.81
+ORD-01211,2026-12-04,West,Clothing,Sneakers,1,83.46,83.46
+ORD-01212,2026-12-04,South,Home & Garden,Plant Pot Set,5,31.82,159.10
+ORD-01213,2026-12-04,North,Electronics,Laptop,2,903.07,1806.14
+ORD-01214,2026-12-04,North,Clothing,T-Shirt,4,20.86,83.44
+ORD-01215,2026-12-04,West,Clothing,Jeans,2,57.10,114.20
+ORD-01216,2026-12-04,East,Electronics,Laptop,1,939.49,939.49
+ORD-01217,2026-12-04,West,Home & Garden,Plant Pot Set,3,35.74,107.22
+ORD-01218,2026-12-04,North,Clothing,Sneakers,2,97.68,195.36
+ORD-01219,2026-12-04,East,Clothing,T-Shirt,2,18.91,37.82
+ORD-01220,2026-12-04,South,Electronics,Wireless Headphones,3,135.14,405.42
+ORD-01221,2026-12-04,North,Electronics,Smartphone,2,780.24,1560.48
+ORD-01222,2026-12-04,South,Home & Garden,Garden Hose,2,30.51,61.02
+ORD-01223,2026-12-04,South,Home & Garden,Cordless Drill,2,111.91,223.82
+ORD-01224,2026-12-04,North,Clothing,Winter Jacket,2,136.98,273.96
+ORD-01225,2026-12-04,South,Sports,Football,1,23.67,23.67
+ORD-01226,2026-12-04,South,Groceries,Dark Chocolate,1,3.87,3.87
+ORD-01227,2026-12-04,South,Groceries,Pasta Pack,1,2.69,2.69
+ORD-01228,2026-12-04,East,Clothing,Sneakers,1,88.78,88.78
+ORD-01229,2026-12-04,South,Sports,Football,3,21.89,65.67
+ORD-01230,2026-12-04,East,Clothing,Sneakers,1,90.62,90.62
+ORD-01231,2026-12-04,North,Sports,Running Shoes,1,106.05,106.05
+ORD-01232,2026-12-04,East,Groceries,Pasta Pack,2,2.65,5.30
+ORD-01233,2026-12-04,North,Home & Garden,Cordless Drill,1,109.42,109.42
+ORD-01234,2026-12-04,East,Clothing,Jeans,2,56.02,112.04
+ORD-01235,2026-12-04,North,Groceries,Organic Coffee,1,13.42,13.42
+ORD-01236,2026-12-04,South,Home & Garden,Garden Hose,3,28.77,86.31
+ORD-01237,2026-12-04,North,Groceries,Pasta Pack,2,2.26,4.52
+ORD-01238,2026-12-04,South,Clothing,Sneakers,1,85.84,85.84
+ORD-01239,2026-12-04,East,Sports,Dumbbell Set,2,76.41,152.82
+ORD-01240,2026-12-04,South,Clothing,Winter Jacket,1,125.47,125.47
+ORD-01241,2026-12-05,North,Groceries,Organic Coffee,2,13.35,26.70
+ORD-01242,2026-12-05,West,Electronics,Laptop,2,953.77,1907.54
+ORD-01243,2026-12-05,South,Sports,Yoga Mat,1,25.46,25.46
+ORD-01244,2026-12-05,East,Home & Garden,Cordless Drill,3,112.09,336.27
+ORD-01245,2026-12-05,North,Clothing,Winter Jacket,2,127.27,254.54
+ORD-01246,2026-12-05,West,Clothing,Sneakers,2,92.05,184.10
+ORD-01247,2026-12-05,West,Home & Garden,Table Lamp,1,45.69,45.69
+ORD-01248,2026-12-05,West,Sports,Football,2,20.98,41.96
+ORD-01249,2026-12-05,North,Groceries,Dark Chocolate,2,4.24,8.48
+ORD-01250,2026-12-05,East,Electronics,Laptop,1,835.66,835.66
+ORD-01251,2026-12-05,West,Clothing,Sneakers,3,87.40,262.20
+ORD-01252,2026-12-05,North,Home & Garden,Cordless Drill,1,113.45,113.45
+ORD-01253,2026-12-05,North,Sports,Dumbbell Set,1,77.51,77.51
+ORD-01254,2026-12-05,South,Clothing,Winter Jacket,2,128.08,256.16
+ORD-01255,2026-12-05,North,Sports,Yoga Mat,1,23.51,23.51
+ORD-01256,2026-12-05,West,Groceries,Pasta Pack,1,2.58,2.58
+ORD-01257,2026-12-05,West,Groceries,Dark Chocolate,1,4.12,4.12
+ORD-01258,2026-12-05,South,Clothing,Winter Jacket,4,138.47,553.88
+ORD-01259,2026-12-05,West,Clothing,T-Shirt,3,19.49,58.47
+ORD-01260,2026-12-05,West,Clothing,T-Shirt,3,19.99,59.97
+ORD-01261,2026-12-05,East,Groceries,Pasta Pack,1,2.50,2.50
+ORD-01262,2026-12-05,South,Sports,Running Shoes,2,106.24,212.48
+ORD-01263,2026-12-05,North,Sports,Dumbbell Set,1,85.88,85.88
+ORD-01264,2026-12-05,East,Electronics,Bluetooth Speaker,1,58.29,58.29
+ORD-01265,2026-12-05,South,Home & Garden,Plant Pot Set,1,35.36,35.36
+ORD-01266,2026-12-05,West,Home & Garden,Table Lamp,4,49.17,196.68
+ORD-01267,2026-12-05,West,Clothing,Winter Jacket,1,137.29,137.29
+ORD-01268,2026-12-05,North,Home & Garden,Garden Hose,3,30.11,90.33
+ORD-01269,2026-12-05,West,Home & Garden,Plant Pot Set,2,34.94,69.88
+ORD-01270,2026-12-05,West,Sports,Dumbbell Set,1,84.65,84.65
+ORD-01271,2026-12-05,East,Clothing,Winter Jacket,4,123.86,495.44
+ORD-01272,2026-12-05,West,Clothing,Jeans,2,63.91,127.82
+ORD-01273,2026-12-05,North,Sports,Football,1,23.27,23.27
+ORD-01274,2026-12-05,West,Sports,Football,1,21.87,21.87
+ORD-01275,2026-12-05,South,Sports,Yoga Mat,2,26.62,53.24
+ORD-01276,2026-12-05,North,Clothing,Winter Jacket,1,127.79,127.79
+ORD-01277,2026-12-05,South,Sports,Football,1,23.28,23.28
+ORD-01278,2026-12-05,North,Home & Garden,Plant Pot Set,1,34.52,34.52
+ORD-01279,2026-12-05,East,Sports,Dumbbell Set,2,84.48,168.96
+ORD-01280,2026-12-05,North,Clothing,Sneakers,1,95.65,95.65
+ORD-01281,2026-12-05,South,Home & Garden,Plant Pot Set,1,36.04,36.04
+ORD-01282,2026-12-05,North,Electronics,Laptop,4,978.97,3915.88
+ORD-01283,2026-12-05,North,Groceries,Olive Oil,5,10.71,53.55
+ORD-01284,2026-12-05,East,Sports,Dumbbell Set,2,71.89,143.78
+ORD-01285,2026-12-05,North,Electronics,Bluetooth Speaker,2,55.11,110.22
+ORD-01286,2026-12-05,North,Home & Garden,Cordless Drill,2,126.79,253.58
+ORD-01287,2026-12-05,North,Electronics,Bluetooth Speaker,2,56.50,113.00
+ORD-01288,2026-12-05,East,Groceries,Olive Oil,1,10.88,10.88
+ORD-01289,2026-12-05,West,Clothing,Sneakers,1,94.21,94.21
+ORD-01290,2026-12-05,East,Clothing,Sneakers,1,96.25,96.25
+ORD-01291,2026-12-05,West,Clothing,T-Shirt,4,19.78,79.12
+ORD-01292,2026-12-05,East,Clothing,Jeans,2,61.52,123.04
+ORD-01293,2026-12-05,West,Clothing,T-Shirt,1,20.13,20.13
+ORD-01294,2026-12-05,West,Home & Garden,Plant Pot Set,4,37.38,149.52
+ORD-01295,2026-12-05,South,Home & Garden,Garden Hose,2,26.13,52.26
+ORD-01296,2026-12-05,North,Groceries,Pasta Pack,4,2.32,9.28
+ORD-01297,2026-12-05,West,Electronics,Smartphone,4,799.60,3198.40
+ORD-01298,2026-12-06,North,Electronics,Bluetooth Speaker,1,61.48,61.48
+ORD-01299,2026-12-06,North,Clothing,Jeans,5,58.99,294.95
+ORD-01300,2026-12-06,East,Clothing,Sneakers,4,85.14,340.56
+ORD-01301,2026-12-06,North,Sports,Running Shoes,1,110.37,110.37
+ORD-01302,2026-12-06,West,Sports,Football,1,23.16,23.16
+ORD-01303,2026-12-06,North,Sports,Football,1,20.03,20.03
+ORD-01304,2026-12-06,North,Electronics,Bluetooth Speaker,2,55.03,110.06
+ORD-01305,2026-12-06,East,Groceries,Dark Chocolate,1,3.54,3.54
+ORD-01306,2026-12-06,North,Home & Garden,Cordless Drill,2,109.78,219.56
+ORD-01307,2026-12-06,North,Clothing,Jeans,1,63.34,63.34
+ORD-01308,2026-12-06,North,Home & Garden,Plant Pot Set,2,34.43,68.86
+ORD-01309,2026-12-06,South,Groceries,Organic Coffee,2,12.57,25.14
+ORD-01310,2026-12-06,North,Electronics,Laptop,4,930.81,3723.24
+ORD-01311,2026-12-06,West,Sports,Yoga Mat,2,24.47,48.94
+ORD-01312,2026-12-06,East,Groceries,Olive Oil,2,8.97,17.94
+ORD-01313,2026-12-06,West,Home & Garden,Plant Pot Set,1,34.64,34.64
+ORD-01314,2026-12-06,East,Sports,Football,3,21.23,63.69
+ORD-01315,2026-12-06,East,Groceries,Olive Oil,1,9.33,9.33
+ORD-01316,2026-12-06,East,Clothing,T-Shirt,2,20.87,41.74
+ORD-01317,2026-12-06,West,Electronics,Bluetooth Speaker,5,55.20,276.00
+ORD-01318,2026-12-06,North,Electronics,Smartphone,3,745.14,2235.42
+ORD-01319,2026-12-06,South,Sports,Dumbbell Set,2,73.01,146.02
+ORD-01320,2026-12-06,North,Groceries,Pasta Pack,2,2.70,5.40
+ORD-01321,2026-12-06,West,Electronics,Bluetooth Speaker,2,59.15,118.30
+ORD-01322,2026-12-06,North,Home & Garden,Cordless Drill,1,109.25,109.25
+ORD-01323,2026-12-06,West,Electronics,Laptop,2,825.81,1651.62
+ORD-01324,2026-12-06,East,Sports,Dumbbell Set,2,85.80,171.60
+ORD-01325,2026-12-06,South,Electronics,Laptop,4,887.74,3550.96
+ORD-01326,2026-12-06,North,Electronics,Smartphone,1,828.45,828.45
+ORD-01327,2026-12-06,South,Clothing,T-Shirt,4,20.10,80.40
+ORD-01328,2026-12-06,South,Home & Garden,Cordless Drill,2,109.35,218.70
+ORD-01329,2026-12-06,North,Clothing,Winter Jacket,3,131.21,393.63
+ORD-01330,2026-12-06,South,Sports,Football,1,20.59,20.59
+ORD-01331,2026-12-06,East,Electronics,Bluetooth Speaker,2,56.80,113.60
+ORD-01332,2026-12-06,West,Clothing,Winter Jacket,4,124.91,499.64
+ORD-01333,2026-12-06,West,Electronics,Wireless Headphones,2,135.37,270.74
+ORD-01334,2026-12-06,North,Electronics,Wireless Headphones,1,116.25,116.25
+ORD-01335,2026-12-06,East,Home & Garden,Cordless Drill,5,127.78,638.90
+ORD-01336,2026-12-06,East,Home & Garden,Plant Pot Set,5,35.30,176.50
+ORD-01337,2026-12-06,North,Groceries,Organic Coffee,1,11.56,11.56
+ORD-01338,2026-12-06,East,Electronics,Smartphone,1,856.37,856.37
+ORD-01339,2026-12-06,South,Sports,Football,3,23.51,70.53
+ORD-01340,2026-12-06,North,Electronics,Laptop,1,835.74,835.74
+ORD-01341,2026-12-06,West,Groceries,Dark Chocolate,2,4.26,8.52
+ORD-01342,2026-12-06,South,Home & Garden,Table Lamp,3,43.15,129.45
+ORD-01343,2026-12-06,West,Clothing,T-Shirt,2,20.42,40.84
+ORD-01344,2026-12-06,South,Groceries,Pasta Pack,1,2.27,2.27
+ORD-01345,2026-12-06,North,Sports,Football,1,20.82,20.82
+ORD-01346,2026-12-06,West,Home & Garden,Garden Hose,2,27.65,55.30
+ORD-01347,2026-12-06,North,Electronics,Bluetooth Speaker,1,58.39,58.39
+ORD-01348,2026-12-06,North,Sports,Football,1,21.31,21.31
+ORD-01349,2026-12-06,East,Groceries,Pasta Pack,3,2.71,8.13
+ORD-01350,2026-12-06,South,Home & Garden,Plant Pot Set,1,35.52,35.52
+ORD-01351,2026-12-06,West,Groceries,Pasta Pack,3,2.65,7.95
+ORD-01352,2026-12-06,South,Home & Garden,Plant Pot Set,1,35.30,35.30
+ORD-01353,2026-12-06,South,Electronics,Smartphone,1,815.90,815.90
+ORD-01354,2026-12-06,West,Groceries,Pasta Pack,2,2.37,4.74
+ORD-01355,2026-12-06,West,Clothing,Winter Jacket,1,125.31,125.31
+ORD-01356,2026-12-07,North,Groceries,Organic Coffee,1,13.27,13.27
+ORD-01357,2026-12-07,East,Clothing,Jeans,5,58.84,294.20
+ORD-01358,2026-12-07,West,Sports,Running Shoes,3,118.72,356.16
+ORD-01359,2026-12-07,South,Home & Garden,Garden Hose,4,30.20,120.80
+ORD-01360,2026-12-07,East,Clothing,T-Shirt,3,21.79,65.37
+ORD-01361,2026-12-07,North,Groceries,Organic Coffee,1,13.31,13.31
+ORD-01362,2026-12-07,North,Home & Garden,Table Lamp,1,48.70,48.70
+ORD-01363,2026-12-07,East,Clothing,Sneakers,1,93.14,93.14
+ORD-01364,2026-12-07,West,Clothing,Jeans,1,54.55,54.55
+ORD-01365,2026-12-07,North,Sports,Yoga Mat,3,23.73,71.19
+ORD-01366,2026-12-07,South,Home & Garden,Garden Hose,2,27.64,55.28
+ORD-01367,2026-12-07,South,Home & Garden,Table Lamp,3,41.86,125.58
+ORD-01368,2026-12-07,South,Clothing,Sneakers,1,87.46,87.46
+ORD-01369,2026-12-07,East,Groceries,Pasta Pack,1,2.72,2.72
+ORD-01370,2026-12-07,West,Sports,Yoga Mat,1,22.92,22.92
+ORD-01371,2026-12-07,West,Electronics,Wireless Headphones,1,126.25,126.25
+ORD-01372,2026-12-07,East,Electronics,Wireless Headphones,5,141.33,706.65
+ORD-01373,2026-12-07,East,Groceries,Pasta Pack,4,2.46,9.84
+ORD-01374,2026-12-07,North,Groceries,Pasta Pack,1,2.70,2.70
+ORD-01375,2026-12-07,North,Home & Garden,Table Lamp,1,46.80,46.80
+ORD-01376,2026-12-07,East,Home & Garden,Cordless Drill,4,123.70,494.80
+ORD-01377,2026-12-07,South,Clothing,Jeans,1,63.50,63.50
+ORD-01378,2026-12-07,North,Clothing,Jeans,2,59.24,118.48
+ORD-01379,2026-12-07,North,Home & Garden,Plant Pot Set,3,34.15,102.45
+ORD-01380,2026-12-07,East,Electronics,Bluetooth Speaker,3,55.95,167.85
+ORD-01381,2026-12-07,North,Groceries,Organic Coffee,3,13.08,39.24
+ORD-01382,2026-12-07,North,Home & Garden,Garden Hose,2,26.38,52.76
+ORD-01383,2026-12-07,West,Clothing,T-Shirt,5,19.71,98.55
+ORD-01384,2026-12-07,East,Groceries,Olive Oil,1,9.60,9.60
+ORD-01385,2026-12-07,North,Sports,Dumbbell Set,2,82.39,164.78
+ORD-01386,2026-12-07,North,Clothing,Jeans,1,62.81,62.81
+ORD-01387,2026-12-07,West,Sports,Football,1,20.16,20.16
+ORD-01388,2026-12-07,South,Home & Garden,Cordless Drill,2,108.96,217.92
+ORD-01389,2026-12-07,East,Home & Garden,Cordless Drill,2,127.85,255.70
+ORD-01390,2026-12-07,North,Groceries,Dark Chocolate,1,4.08,4.08
+ORD-01391,2026-12-07,East,Home & Garden,Cordless Drill,1,124.03,124.03
+ORD-01392,2026-12-07,North,Groceries,Organic Coffee,2,12.99,25.98
+ORD-01393,2026-12-07,West,Electronics,Bluetooth Speaker,1,63.98,63.98
+ORD-01394,2026-12-07,North,Electronics,Bluetooth Speaker,1,59.85,59.85
+ORD-01395,2026-12-07,East,Clothing,Winter Jacket,2,123.92,247.84
+ORD-01396,2026-12-07,West,Electronics,Laptop,4,817.85,3271.40
+ORD-01397,2026-12-07,North,Electronics,Laptop,2,809.48,1618.96
+ORD-01398,2026-12-07,West,Electronics,Laptop,2,912.14,1824.28
+ORD-01399,2026-12-07,North,Groceries,Dark Chocolate,3,4.16,12.48
+ORD-01400,2026-12-07,North,Electronics,Laptop,2,946.05,1892.10
+ORD-01401,2026-12-07,South,Sports,Yoga Mat,2,26.50,53.00
+ORD-01402,2026-12-07,East,Clothing,Sneakers,1,86.13,86.13
+ORD-01403,2026-12-07,East,Clothing,Winter Jacket,3,132.76,398.28
+ORD-01404,2026-12-07,South,Home & Garden,Plant Pot Set,1,34.42,34.42
+ORD-01405,2026-12-07,East,Electronics,Wireless Headphones,2,140.80,281.60
+ORD-01406,2026-12-07,North,Home & Garden,Garden Hose,4,26.80,107.20
+ORD-01407,2026-12-07,West,Electronics,Smartphone,2,758.30,1516.60
+ORD-01408,2026-12-07,West,Clothing,Winter Jacket,1,126.47,126.47
+ORD-01409,2026-12-07,South,Electronics,Laptop,1,841.56,841.56
+ORD-01410,2026-12-07,North,Clothing,T-Shirt,1,18.37,18.37
+ORD-01411,2026-12-07,West,Electronics,Bluetooth Speaker,1,62.17,62.17
+ORD-01412,2026-12-08,North,Sports,Yoga Mat,1,25.57,25.57
+ORD-01413,2026-12-08,West,Electronics,Laptop,1,826.85,826.85
+ORD-01414,2026-12-08,East,Clothing,T-Shirt,1,18.12,18.12
+ORD-01415,2026-12-08,North,Clothing,Sneakers,1,97.00,97.00
+ORD-01416,2026-12-08,North,Home & Garden,Garden Hose,1,28.91,28.91
+ORD-01417,2026-12-08,North,Groceries,Pasta Pack,2,2.53,5.06
+ORD-01418,2026-12-08,North,Sports,Dumbbell Set,1,75.91,75.91
+ORD-01419,2026-12-08,South,Home & Garden,Table Lamp,1,47.55,47.55
+ORD-01420,2026-12-08,West,Electronics,Smartphone,1,805.00,805.00
+ORD-01421,2026-12-08,East,Clothing,T-Shirt,5,21.14,105.70
+ORD-01422,2026-12-08,South,Sports,Dumbbell Set,4,71.11,284.44
+ORD-01423,2026-12-08,North,Home & Garden,Cordless Drill,3,130.88,392.64
+ORD-01424,2026-12-08,South,Groceries,Pasta Pack,3,2.27,6.81
+ORD-01425,2026-12-08,East,Clothing,Sneakers,3,92.53,277.59
+ORD-01426,2026-12-08,West,Groceries,Dark Chocolate,2,3.67,7.34
+ORD-01427,2026-12-08,East,Groceries,Pasta Pack,5,2.57,12.85
+ORD-01428,2026-12-08,East,Clothing,Winter Jacket,2,124.91,249.82
+ORD-01429,2026-12-08,South,Electronics,Smartphone,1,822.40,822.40
+ORD-01430,2026-12-08,East,Groceries,Olive Oil,4,9.73,38.92
+ORD-01431,2026-12-08,North,Sports,Yoga Mat,2,26.44,52.88
+ORD-01432,2026-12-08,West,Electronics,Laptop,1,929.97,929.97
+ORD-01433,2026-12-08,West,Groceries,Pasta Pack,3,2.44,7.32
+ORD-01434,2026-12-08,South,Groceries,Organic Coffee,4,12.41,49.64
+ORD-01435,2026-12-08,East,Clothing,T-Shirt,2,20.93,41.86
+ORD-01436,2026-12-08,West,Electronics,Bluetooth Speaker,1,62.64,62.64
+ORD-01437,2026-12-08,East,Groceries,Organic Coffee,4,11.95,47.80
+ORD-01438,2026-12-08,North,Electronics,Smartphone,2,876.39,1752.78
+ORD-01439,2026-12-08,East,Clothing,Sneakers,1,83.13,83.13
+ORD-01440,2026-12-08,North,Sports,Dumbbell Set,1,72.13,72.13
+ORD-01441,2026-12-08,North,Clothing,Jeans,2,63.50,127.00
+ORD-01442,2026-12-08,South,Groceries,Organic Coffee,2,13.73,27.46
+ORD-01443,2026-12-08,East,Clothing,Sneakers,1,80.13,80.13
+ORD-01444,2026-12-08,North,Sports,Running Shoes,5,108.52,542.60
+ORD-01445,2026-12-08,North,Sports,Football,2,21.98,43.96
+ORD-01446,2026-12-08,South,Sports,Yoga Mat,1,23.89,23.89
+ORD-01447,2026-12-08,West,Electronics,Smartphone,4,772.59,3090.36
+ORD-01448,2026-12-08,North,Groceries,Olive Oil,1,10.85,10.85
+ORD-01449,2026-12-08,East,Clothing,Jeans,1,56.98,56.98
+ORD-01450,2026-12-08,East,Electronics,Laptop,2,954.39,1908.78
+ORD-01451,2026-12-08,West,Clothing,Winter Jacket,2,122.48,244.96
+ORD-01452,2026-12-08,North,Groceries,Pasta Pack,1,2.51,2.51
+ORD-01453,2026-12-08,South,Home & Garden,Cordless Drill,2,125.29,250.58
+ORD-01454,2026-12-08,West,Electronics,Wireless Headphones,1,139.75,139.75
+ORD-01455,2026-12-08,North,Sports,Dumbbell Set,3,72.08,216.24
+ORD-01456,2026-12-08,South,Home & Garden,Cordless Drill,2,108.67,217.34
+ORD-01457,2026-12-08,South,Clothing,Sneakers,2,87.25,174.50
+ORD-01458,2026-12-08,South,Groceries,Organic Coffee,2,12.38,24.76
+ORD-01459,2026-12-08,East,Home & Garden,Garden Hose,4,28.07,112.28
+ORD-01460,2026-12-08,North,Clothing,Winter Jacket,1,131.27,131.27
+ORD-01461,2026-12-08,South,Sports,Dumbbell Set,1,85.39,85.39
+ORD-01462,2026-12-08,North,Clothing,Sneakers,1,93.00,93.00
+ORD-01463,2026-12-08,South,Groceries,Organic Coffee,2,11.57,23.14
+ORD-01464,2026-12-08,East,Sports,Running Shoes,4,105.85,423.40
